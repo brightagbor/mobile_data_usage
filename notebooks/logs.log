@@ -1,0 +1,2418 @@
+2026-03-27 02:58:48,201:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 02:58:48,201:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 02:58:48,201:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 02:58:48,201:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 02:58:48,310:INFO:PyCaret RegressionExperiment
+2026-03-27 02:58:48,310:INFO:Logging name: reg-default-name
+2026-03-27 02:58:48,310:INFO:ML Usecase: MLUsecase.REGRESSION
+2026-03-27 02:58:48,310:INFO:version 3.3.2
+2026-03-27 02:58:48,310:INFO:Initializing setup()
+2026-03-27 02:58:48,310:INFO:self.USI: 1258
+2026-03-27 02:58:48,310:INFO:self._variable_keys: {'idx', 'html_param', 'fold_shuffle_param', 'logging_param', 'log_plots_param', 'exp_name_log', '_available_plots', 'y_train', 'X_test', 'data', 'y_test', 'fold_generator', 'seed', 'USI', 'X', 'n_jobs_param', 'pipeline', 'y', 'X_train', 'memory', 'gpu_n_jobs_param', 'fold_groups_param', 'target_param', 'transform_target_param', 'exp_id', '_ml_usecase', 'gpu_param'}
+2026-03-27 02:58:48,310:INFO:Checking environment
+2026-03-27 02:58:48,310:INFO:python_version: 3.11.5
+2026-03-27 02:58:48,310:INFO:python_build: ('main', 'Sep 11 2023 13:54:46')
+2026-03-27 02:58:48,310:INFO:machine: x86_64
+2026-03-27 02:58:48,310:INFO:platform: Linux-6.8.0-106-generic-x86_64-with-glibc2.39
+2026-03-27 02:58:48,311:INFO:Memory: svmem(total=67167109120, available=55179227136, percent=17.8, used=10508992512, free=49634840576, active=11465863168, inactive=3958259712, buffers=612847616, cached=6410428416, shared=729952256, slab=873742336)
+2026-03-27 02:58:48,311:INFO:Physical Core: 6
+2026-03-27 02:58:48,311:INFO:Logical Core: 12
+2026-03-27 02:58:48,311:INFO:Checking libraries
+2026-03-27 02:58:48,311:INFO:System:
+2026-03-27 02:58:48,311:INFO:    python: 3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]
+2026-03-27 02:58:48,311:INFO:executable: /home/agbor/anaconda3/envs/tf/bin/python
+2026-03-27 02:58:48,311:INFO:   machine: Linux-6.8.0-106-generic-x86_64-with-glibc2.39
+2026-03-27 02:58:48,311:INFO:PyCaret required dependencies:
+2026-03-27 02:58:48,312:INFO:                 pip: 24.2
+2026-03-27 02:58:48,312:INFO:          setuptools: 72.1.0
+2026-03-27 02:58:48,312:INFO:             pycaret: 3.3.2
+2026-03-27 02:58:48,313:INFO:             IPython: 8.25.0
+2026-03-27 02:58:48,313:INFO:          ipywidgets: 8.1.5
+2026-03-27 02:58:48,313:INFO:                tqdm: 4.67.0
+2026-03-27 02:58:48,313:INFO:               numpy: 1.26.4
+2026-03-27 02:58:48,313:INFO:              pandas: 2.1.4
+2026-03-27 02:58:48,313:INFO:              jinja2: 3.1.4
+2026-03-27 02:58:48,313:INFO:               scipy: 1.11.4
+2026-03-27 02:58:48,313:INFO:              joblib: 1.3.2
+2026-03-27 02:58:48,313:INFO:             sklearn: 1.4.2
+2026-03-27 02:58:48,313:INFO:                pyod: 2.0.2
+2026-03-27 02:58:48,313:INFO:            imblearn: 0.12.4
+2026-03-27 02:58:48,313:INFO:   category_encoders: 2.6.3
+2026-03-27 02:58:48,313:INFO:            lightgbm: 4.5.0
+2026-03-27 02:58:48,313:INFO:               numba: 0.58.1
+2026-03-27 02:58:48,313:INFO:            requests: 2.32.3
+2026-03-27 02:58:48,313:INFO:          matplotlib: 3.7.5
+2026-03-27 02:58:48,313:INFO:          scikitplot: 0.3.7
+2026-03-27 02:58:48,313:INFO:         yellowbrick: 1.5
+2026-03-27 02:58:48,313:INFO:              plotly: 5.24.1
+2026-03-27 02:58:48,313:INFO:    plotly-resampler: Not installed
+2026-03-27 02:58:48,313:INFO:             kaleido: 0.2.1
+2026-03-27 02:58:48,313:INFO:           schemdraw: 0.15
+2026-03-27 02:58:48,313:INFO:         statsmodels: 0.14.2
+2026-03-27 02:58:48,313:INFO:              sktime: 0.26.0
+2026-03-27 02:58:48,313:INFO:               tbats: 1.1.3
+2026-03-27 02:58:48,313:INFO:            pmdarima: 2.0.4
+2026-03-27 02:58:48,313:INFO:              psutil: 5.9.0
+2026-03-27 02:58:48,313:INFO:          markupsafe: 2.1.3
+2026-03-27 02:58:48,313:INFO:             pickle5: Not installed
+2026-03-27 02:58:48,313:INFO:         cloudpickle: 3.1.1
+2026-03-27 02:58:48,313:INFO:         deprecation: 2.1.0
+2026-03-27 02:58:48,313:INFO:              xxhash: 3.5.0
+2026-03-27 02:58:48,313:INFO:           wurlitzer: 3.1.1
+2026-03-27 02:58:48,313:INFO:PyCaret optional dependencies:
+2026-03-27 02:58:48,322:INFO:                shap: 0.46.0
+2026-03-27 02:58:48,322:INFO:           interpret: 0.7.3
+2026-03-27 02:58:48,322:INFO:                umap: Not installed
+2026-03-27 02:58:48,322:INFO:     ydata_profiling: 4.16.1
+2026-03-27 02:58:48,322:INFO:  explainerdashboard: Not installed
+2026-03-27 02:58:48,322:INFO:             autoviz: Not installed
+2026-03-27 02:58:48,322:INFO:           fairlearn: Not installed
+2026-03-27 02:58:48,322:INFO:          deepchecks: Not installed
+2026-03-27 02:58:48,322:INFO:             xgboost: 2.1.3
+2026-03-27 02:58:48,322:INFO:            catboost: 1.2.7
+2026-03-27 02:58:48,322:INFO:              kmodes: Not installed
+2026-03-27 02:58:48,322:INFO:             mlxtend: Not installed
+2026-03-27 02:58:48,322:INFO:       statsforecast: Not installed
+2026-03-27 02:58:48,322:INFO:        tune_sklearn: Not installed
+2026-03-27 02:58:48,322:INFO:                 ray: Not installed
+2026-03-27 02:58:48,322:INFO:            hyperopt: Not installed
+2026-03-27 02:58:48,322:INFO:              optuna: 4.4.0
+2026-03-27 02:58:48,322:INFO:               skopt: 0.10.2
+2026-03-27 02:58:48,322:INFO:              mlflow: Not installed
+2026-03-27 02:58:48,322:INFO:              gradio: Not installed
+2026-03-27 02:58:48,322:INFO:             fastapi: Not installed
+2026-03-27 02:58:48,322:INFO:             uvicorn: Not installed
+2026-03-27 02:58:48,322:INFO:              m2cgen: Not installed
+2026-03-27 02:58:48,322:INFO:           evidently: Not installed
+2026-03-27 02:58:48,322:INFO:               fugue: Not installed
+2026-03-27 02:58:48,322:INFO:           streamlit: Not installed
+2026-03-27 02:58:48,322:INFO:             prophet: Not installed
+2026-03-27 02:58:48,322:INFO:None
+2026-03-27 02:58:48,322:INFO:Set up data.
+2026-03-27 02:58:48,327:INFO:Set up folding strategy.
+2026-03-27 02:58:48,327:INFO:Set up train/test split.
+2026-03-27 02:58:48,333:INFO:Set up index.
+2026-03-27 02:58:48,333:INFO:Assigning column types.
+2026-03-27 02:58:48,336:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2026-03-27 02:58:48,336:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,339:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,343:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,385:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,414:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,415:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:48,417:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:48,417:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,421:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,424:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,463:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,494:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,495:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:48,496:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:48,497:INFO:Engine successfully changes for model 'lasso' to 'sklearn'.
+2026-03-27 02:58:48,500:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,503:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,542:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,575:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,575:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:48,577:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:48,581:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,583:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,625:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,655:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,657:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:48,659:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:48,659:INFO:Engine successfully changes for model 'ridge' to 'sklearn'.
+2026-03-27 02:58:48,665:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,713:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,749:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,749:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:48,751:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:48,759:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,798:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,830:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,830:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:48,832:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:48,832:INFO:Engine successfully changes for model 'en' to 'sklearn'.
+2026-03-27 02:58:48,875:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,906:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,906:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:48,908:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:48,950:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,980:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 02:58:48,980:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:48,982:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:48,982:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2026-03-27 02:58:49,025:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:49,054:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:49,055:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:49,099:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 02:58:49,127:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:49,129:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:49,129:INFO:Engine successfully changes for model 'svm' to 'sklearn'.
+2026-03-27 02:58:49,207:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:49,210:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:49,325:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:49,328:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:49,329:INFO:Preparing preprocessing pipeline...
+2026-03-27 02:58:49,329:INFO:Set up simple imputation.
+2026-03-27 02:58:49,332:INFO:Set up encoding of ordinal features.
+2026-03-27 02:58:49,336:INFO:Set up encoding of categorical features.
+2026-03-27 02:58:49,399:INFO:Finished creating preprocessing pipeline.
+2026-03-27 02:58:49,427:INFO:Pipeline: Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['app_usage_time', 'screen_time',
+                                             'battery_drain',
+                                             'num_apps_installed', 'age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['device_model', 'os', 'gender',
+                                             'user_behaviour'],
+                                    transformer=SimpleImputer(strategy='most_f...
+                                                               mapping=[{'col': 'os',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Android    0
+iOS        1
+NaN       -1
+dtype: int64},
+                                                                        {'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Female    0
+Male      1
+NaN      -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['device_model', 'user_behaviour'],
+                                    transformer=OneHotEncoder(cols=['device_model',
+                                                                    'user_behaviour'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True)))])
+2026-03-27 02:58:49,427:INFO:Creating final display dataframe.
+2026-03-27 02:58:49,589:INFO:Setup _display_container:                     Description             Value
+0                    Session id               123
+1                        Target        data_usage
+2                   Target type        Regression
+3           Original data shape         (700, 10)
+4        Transformed data shape         (700, 18)
+5   Transformed train set shape         (489, 18)
+6    Transformed test set shape         (211, 18)
+7              Numeric features                 5
+8          Categorical features                 4
+9                    Preprocess              True
+10              Imputation type            simple
+11           Numeric imputation              mean
+12       Categorical imputation              mode
+13     Maximum one-hot encoding                25
+14              Encoding method              None
+15               Fold Generator             KFold
+16                  Fold Number                10
+17                     CPU Jobs                -1
+18                      Use GPU             False
+19               Log Experiment             False
+20              Experiment Name  reg-default-name
+21                          USI              1258
+2026-03-27 02:58:49,675:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:49,677:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:49,750:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 02:58:49,752:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 02:58:49,752:INFO:setup() successfully completed in 1.44s...............
+2026-03-27 02:58:51,787:INFO:Initializing compare_models()
+2026-03-27 02:58:51,787:INFO:compare_models(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, include=None, exclude=None, fold=None, round=4, cross_validation=True, sort=R2, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, 'include': None, 'exclude': None, 'fold': None, 'round': 4, 'cross_validation': True, 'sort': 'R2', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.regression.oop.RegressionExperiment'>})
+2026-03-27 02:58:51,787:INFO:Checking exceptions
+2026-03-27 02:58:51,790:INFO:Preparing display monitor
+2026-03-27 02:58:51,816:INFO:Initializing Linear Regression
+2026-03-27 02:58:51,816:INFO:Total runtime is 3.5047531127929686e-06 minutes
+2026-03-27 02:58:51,820:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:51,821:INFO:Initializing create_model()
+2026-03-27 02:58:51,821:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=lr, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:51,821:INFO:Checking exceptions
+2026-03-27 02:58:51,821:INFO:Importing libraries
+2026-03-27 02:58:51,821:INFO:Copying training dataset
+2026-03-27 02:58:51,826:INFO:Defining folds
+2026-03-27 02:58:51,826:INFO:Declaring metric variables
+2026-03-27 02:58:51,830:INFO:Importing untrained model
+2026-03-27 02:58:51,835:INFO:Linear Regression Imported successfully
+2026-03-27 02:58:51,842:INFO:Starting cross validation
+2026-03-27 02:58:51,847:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:55,122:INFO:Calculating mean and std
+2026-03-27 02:58:55,124:INFO:Creating metrics dataframe
+2026-03-27 02:58:55,126:INFO:Uploading results into container
+2026-03-27 02:58:55,127:INFO:Uploading model into container now
+2026-03-27 02:58:55,127:INFO:_master_model_container: 1
+2026-03-27 02:58:55,127:INFO:_display_container: 2
+2026-03-27 02:58:55,128:INFO:LinearRegression(n_jobs=-1)
+2026-03-27 02:58:55,128:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:55,327:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:55,327:INFO:Creating metrics dataframe
+2026-03-27 02:58:55,331:INFO:Initializing Lasso Regression
+2026-03-27 02:58:55,332:INFO:Total runtime is 0.05859212875366211 minutes
+2026-03-27 02:58:55,334:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:55,334:INFO:Initializing create_model()
+2026-03-27 02:58:55,334:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=lasso, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:55,334:INFO:Checking exceptions
+2026-03-27 02:58:55,334:INFO:Importing libraries
+2026-03-27 02:58:55,334:INFO:Copying training dataset
+2026-03-27 02:58:55,337:INFO:Defining folds
+2026-03-27 02:58:55,337:INFO:Declaring metric variables
+2026-03-27 02:58:55,340:INFO:Importing untrained model
+2026-03-27 02:58:55,342:INFO:Lasso Regression Imported successfully
+2026-03-27 02:58:55,347:INFO:Starting cross validation
+2026-03-27 02:58:55,348:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:57,105:INFO:Calculating mean and std
+2026-03-27 02:58:57,106:INFO:Creating metrics dataframe
+2026-03-27 02:58:57,107:INFO:Uploading results into container
+2026-03-27 02:58:57,108:INFO:Uploading model into container now
+2026-03-27 02:58:57,108:INFO:_master_model_container: 2
+2026-03-27 02:58:57,108:INFO:_display_container: 2
+2026-03-27 02:58:57,108:INFO:Lasso(random_state=123)
+2026-03-27 02:58:57,108:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:57,301:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:57,301:INFO:Creating metrics dataframe
+2026-03-27 02:58:57,306:INFO:Initializing Ridge Regression
+2026-03-27 02:58:57,306:INFO:Total runtime is 0.09149895111719768 minutes
+2026-03-27 02:58:57,308:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:57,308:INFO:Initializing create_model()
+2026-03-27 02:58:57,308:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=ridge, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:57,308:INFO:Checking exceptions
+2026-03-27 02:58:57,308:INFO:Importing libraries
+2026-03-27 02:58:57,308:INFO:Copying training dataset
+2026-03-27 02:58:57,312:INFO:Defining folds
+2026-03-27 02:58:57,312:INFO:Declaring metric variables
+2026-03-27 02:58:57,314:INFO:Importing untrained model
+2026-03-27 02:58:57,317:INFO:Ridge Regression Imported successfully
+2026-03-27 02:58:57,323:INFO:Starting cross validation
+2026-03-27 02:58:57,324:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:57,458:INFO:Calculating mean and std
+2026-03-27 02:58:57,459:INFO:Creating metrics dataframe
+2026-03-27 02:58:57,460:INFO:Uploading results into container
+2026-03-27 02:58:57,460:INFO:Uploading model into container now
+2026-03-27 02:58:57,461:INFO:_master_model_container: 3
+2026-03-27 02:58:57,461:INFO:_display_container: 2
+2026-03-27 02:58:57,461:INFO:Ridge(random_state=123)
+2026-03-27 02:58:57,461:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:57,625:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:57,625:INFO:Creating metrics dataframe
+2026-03-27 02:58:57,629:INFO:Initializing Elastic Net
+2026-03-27 02:58:57,629:INFO:Total runtime is 0.09688534736633302 minutes
+2026-03-27 02:58:57,631:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:57,631:INFO:Initializing create_model()
+2026-03-27 02:58:57,631:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=en, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:57,631:INFO:Checking exceptions
+2026-03-27 02:58:57,631:INFO:Importing libraries
+2026-03-27 02:58:57,631:INFO:Copying training dataset
+2026-03-27 02:58:57,636:INFO:Defining folds
+2026-03-27 02:58:57,636:INFO:Declaring metric variables
+2026-03-27 02:58:57,638:INFO:Importing untrained model
+2026-03-27 02:58:57,640:INFO:Elastic Net Imported successfully
+2026-03-27 02:58:57,645:INFO:Starting cross validation
+2026-03-27 02:58:57,646:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:57,795:INFO:Calculating mean and std
+2026-03-27 02:58:57,796:INFO:Creating metrics dataframe
+2026-03-27 02:58:57,797:INFO:Uploading results into container
+2026-03-27 02:58:57,798:INFO:Uploading model into container now
+2026-03-27 02:58:57,799:INFO:_master_model_container: 4
+2026-03-27 02:58:57,799:INFO:_display_container: 2
+2026-03-27 02:58:57,799:INFO:ElasticNet(random_state=123)
+2026-03-27 02:58:57,799:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:57,960:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:57,960:INFO:Creating metrics dataframe
+2026-03-27 02:58:57,965:INFO:Initializing Least Angle Regression
+2026-03-27 02:58:57,966:INFO:Total runtime is 0.10249250729878745 minutes
+2026-03-27 02:58:57,968:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:57,968:INFO:Initializing create_model()
+2026-03-27 02:58:57,968:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=lar, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:57,968:INFO:Checking exceptions
+2026-03-27 02:58:57,968:INFO:Importing libraries
+2026-03-27 02:58:57,968:INFO:Copying training dataset
+2026-03-27 02:58:57,972:INFO:Defining folds
+2026-03-27 02:58:57,972:INFO:Declaring metric variables
+2026-03-27 02:58:57,974:INFO:Importing untrained model
+2026-03-27 02:58:57,976:INFO:Least Angle Regression Imported successfully
+2026-03-27 02:58:57,980:INFO:Starting cross validation
+2026-03-27 02:58:57,981:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:58,057:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_least_angle.py:688: ConvergenceWarning: Regressors in active set degenerate. Dropping a regressor, after 20 iterations, i.e. alpha=1.048e+01, with an active set of 16 regressors, and the smallest cholesky pivot element being 2.220e-16. Reduce max_iter or increase eps parameters.
+  warnings.warn(
+
+2026-03-27 02:58:58,112:INFO:Calculating mean and std
+2026-03-27 02:58:58,113:INFO:Creating metrics dataframe
+2026-03-27 02:58:58,115:INFO:Uploading results into container
+2026-03-27 02:58:58,116:INFO:Uploading model into container now
+2026-03-27 02:58:58,116:INFO:_master_model_container: 5
+2026-03-27 02:58:58,116:INFO:_display_container: 2
+2026-03-27 02:58:58,117:INFO:Lars(random_state=123)
+2026-03-27 02:58:58,117:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:58,275:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:58,275:INFO:Creating metrics dataframe
+2026-03-27 02:58:58,280:INFO:Initializing Lasso Least Angle Regression
+2026-03-27 02:58:58,280:INFO:Total runtime is 0.10773816108703614 minutes
+2026-03-27 02:58:58,284:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:58,284:INFO:Initializing create_model()
+2026-03-27 02:58:58,284:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=llar, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:58,284:INFO:Checking exceptions
+2026-03-27 02:58:58,284:INFO:Importing libraries
+2026-03-27 02:58:58,284:INFO:Copying training dataset
+2026-03-27 02:58:58,287:INFO:Defining folds
+2026-03-27 02:58:58,287:INFO:Declaring metric variables
+2026-03-27 02:58:58,290:INFO:Importing untrained model
+2026-03-27 02:58:58,292:INFO:Lasso Least Angle Regression Imported successfully
+2026-03-27 02:58:58,296:INFO:Starting cross validation
+2026-03-27 02:58:58,297:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:58,442:INFO:Calculating mean and std
+2026-03-27 02:58:58,443:INFO:Creating metrics dataframe
+2026-03-27 02:58:58,444:INFO:Uploading results into container
+2026-03-27 02:58:58,444:INFO:Uploading model into container now
+2026-03-27 02:58:58,445:INFO:_master_model_container: 6
+2026-03-27 02:58:58,445:INFO:_display_container: 2
+2026-03-27 02:58:58,445:INFO:LassoLars(random_state=123)
+2026-03-27 02:58:58,445:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:58,603:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:58,603:INFO:Creating metrics dataframe
+2026-03-27 02:58:58,608:INFO:Initializing Orthogonal Matching Pursuit
+2026-03-27 02:58:58,608:INFO:Total runtime is 0.11319821675618491 minutes
+2026-03-27 02:58:58,610:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:58,610:INFO:Initializing create_model()
+2026-03-27 02:58:58,610:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=omp, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:58,610:INFO:Checking exceptions
+2026-03-27 02:58:58,610:INFO:Importing libraries
+2026-03-27 02:58:58,610:INFO:Copying training dataset
+2026-03-27 02:58:58,613:INFO:Defining folds
+2026-03-27 02:58:58,613:INFO:Declaring metric variables
+2026-03-27 02:58:58,616:INFO:Importing untrained model
+2026-03-27 02:58:58,619:INFO:Orthogonal Matching Pursuit Imported successfully
+2026-03-27 02:58:58,624:INFO:Starting cross validation
+2026-03-27 02:58:58,625:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:58,773:INFO:Calculating mean and std
+2026-03-27 02:58:58,774:INFO:Creating metrics dataframe
+2026-03-27 02:58:58,775:INFO:Uploading results into container
+2026-03-27 02:58:58,776:INFO:Uploading model into container now
+2026-03-27 02:58:58,776:INFO:_master_model_container: 7
+2026-03-27 02:58:58,776:INFO:_display_container: 2
+2026-03-27 02:58:58,776:INFO:OrthogonalMatchingPursuit()
+2026-03-27 02:58:58,776:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:58,935:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:58,935:INFO:Creating metrics dataframe
+2026-03-27 02:58:58,940:INFO:Initializing Bayesian Ridge
+2026-03-27 02:58:58,940:INFO:Total runtime is 0.11873997449874879 minutes
+2026-03-27 02:58:58,942:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:58,943:INFO:Initializing create_model()
+2026-03-27 02:58:58,943:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=br, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:58,943:INFO:Checking exceptions
+2026-03-27 02:58:58,943:INFO:Importing libraries
+2026-03-27 02:58:58,943:INFO:Copying training dataset
+2026-03-27 02:58:58,946:INFO:Defining folds
+2026-03-27 02:58:58,946:INFO:Declaring metric variables
+2026-03-27 02:58:58,949:INFO:Importing untrained model
+2026-03-27 02:58:58,952:INFO:Bayesian Ridge Imported successfully
+2026-03-27 02:58:58,956:INFO:Starting cross validation
+2026-03-27 02:58:58,957:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:59,102:INFO:Calculating mean and std
+2026-03-27 02:58:59,103:INFO:Creating metrics dataframe
+2026-03-27 02:58:59,105:INFO:Uploading results into container
+2026-03-27 02:58:59,105:INFO:Uploading model into container now
+2026-03-27 02:58:59,106:INFO:_master_model_container: 8
+2026-03-27 02:58:59,106:INFO:_display_container: 2
+2026-03-27 02:58:59,106:INFO:BayesianRidge()
+2026-03-27 02:58:59,106:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:59,264:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:59,264:INFO:Creating metrics dataframe
+2026-03-27 02:58:59,269:INFO:Initializing Passive Aggressive Regressor
+2026-03-27 02:58:59,269:INFO:Total runtime is 0.12422300577163697 minutes
+2026-03-27 02:58:59,271:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:59,271:INFO:Initializing create_model()
+2026-03-27 02:58:59,272:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=par, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:59,272:INFO:Checking exceptions
+2026-03-27 02:58:59,272:INFO:Importing libraries
+2026-03-27 02:58:59,272:INFO:Copying training dataset
+2026-03-27 02:58:59,275:INFO:Defining folds
+2026-03-27 02:58:59,276:INFO:Declaring metric variables
+2026-03-27 02:58:59,278:INFO:Importing untrained model
+2026-03-27 02:58:59,282:INFO:Passive Aggressive Regressor Imported successfully
+2026-03-27 02:58:59,286:INFO:Starting cross validation
+2026-03-27 02:58:59,288:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:59,430:INFO:Calculating mean and std
+2026-03-27 02:58:59,430:INFO:Creating metrics dataframe
+2026-03-27 02:58:59,432:INFO:Uploading results into container
+2026-03-27 02:58:59,432:INFO:Uploading model into container now
+2026-03-27 02:58:59,433:INFO:_master_model_container: 9
+2026-03-27 02:58:59,433:INFO:_display_container: 2
+2026-03-27 02:58:59,433:INFO:PassiveAggressiveRegressor(random_state=123)
+2026-03-27 02:58:59,433:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:59,585:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:59,586:INFO:Creating metrics dataframe
+2026-03-27 02:58:59,592:INFO:Initializing Huber Regressor
+2026-03-27 02:58:59,592:INFO:Total runtime is 0.1295997937520345 minutes
+2026-03-27 02:58:59,594:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:59,594:INFO:Initializing create_model()
+2026-03-27 02:58:59,594:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=huber, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:59,595:INFO:Checking exceptions
+2026-03-27 02:58:59,595:INFO:Importing libraries
+2026-03-27 02:58:59,595:INFO:Copying training dataset
+2026-03-27 02:58:59,599:INFO:Defining folds
+2026-03-27 02:58:59,599:INFO:Declaring metric variables
+2026-03-27 02:58:59,601:INFO:Importing untrained model
+2026-03-27 02:58:59,604:INFO:Huber Regressor Imported successfully
+2026-03-27 02:58:59,608:INFO:Starting cross validation
+2026-03-27 02:58:59,609:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:58:59,705:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,711:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,714:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,716:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,722:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,726:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,741:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,752:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,756:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,759:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 02:58:59,785:INFO:Calculating mean and std
+2026-03-27 02:58:59,786:INFO:Creating metrics dataframe
+2026-03-27 02:58:59,788:INFO:Uploading results into container
+2026-03-27 02:58:59,788:INFO:Uploading model into container now
+2026-03-27 02:58:59,788:INFO:_master_model_container: 10
+2026-03-27 02:58:59,789:INFO:_display_container: 2
+2026-03-27 02:58:59,789:INFO:HuberRegressor()
+2026-03-27 02:58:59,789:INFO:create_model() successfully completed......................................
+2026-03-27 02:58:59,976:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:58:59,976:INFO:Creating metrics dataframe
+2026-03-27 02:58:59,984:INFO:Initializing K Neighbors Regressor
+2026-03-27 02:58:59,984:INFO:Total runtime is 0.13612942298253378 minutes
+2026-03-27 02:58:59,986:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:58:59,986:INFO:Initializing create_model()
+2026-03-27 02:58:59,986:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=knn, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:58:59,986:INFO:Checking exceptions
+2026-03-27 02:58:59,986:INFO:Importing libraries
+2026-03-27 02:58:59,986:INFO:Copying training dataset
+2026-03-27 02:58:59,990:INFO:Defining folds
+2026-03-27 02:58:59,990:INFO:Declaring metric variables
+2026-03-27 02:58:59,992:INFO:Importing untrained model
+2026-03-27 02:58:59,995:INFO:K Neighbors Regressor Imported successfully
+2026-03-27 02:59:00,001:INFO:Starting cross validation
+2026-03-27 02:59:00,002:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:00,191:INFO:Calculating mean and std
+2026-03-27 02:59:00,192:INFO:Creating metrics dataframe
+2026-03-27 02:59:00,193:INFO:Uploading results into container
+2026-03-27 02:59:00,193:INFO:Uploading model into container now
+2026-03-27 02:59:00,194:INFO:_master_model_container: 11
+2026-03-27 02:59:00,194:INFO:_display_container: 2
+2026-03-27 02:59:00,194:INFO:KNeighborsRegressor(n_jobs=-1)
+2026-03-27 02:59:00,194:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:00,370:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:00,370:INFO:Creating metrics dataframe
+2026-03-27 02:59:00,380:INFO:Initializing Decision Tree Regressor
+2026-03-27 02:59:00,380:INFO:Total runtime is 0.1427282174428304 minutes
+2026-03-27 02:59:00,383:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:59:00,383:INFO:Initializing create_model()
+2026-03-27 02:59:00,383:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=dt, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:00,384:INFO:Checking exceptions
+2026-03-27 02:59:00,384:INFO:Importing libraries
+2026-03-27 02:59:00,384:INFO:Copying training dataset
+2026-03-27 02:59:00,389:INFO:Defining folds
+2026-03-27 02:59:00,389:INFO:Declaring metric variables
+2026-03-27 02:59:00,392:INFO:Importing untrained model
+2026-03-27 02:59:00,396:INFO:Decision Tree Regressor Imported successfully
+2026-03-27 02:59:00,401:INFO:Starting cross validation
+2026-03-27 02:59:00,402:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:00,626:INFO:Calculating mean and std
+2026-03-27 02:59:00,627:INFO:Creating metrics dataframe
+2026-03-27 02:59:00,628:INFO:Uploading results into container
+2026-03-27 02:59:00,629:INFO:Uploading model into container now
+2026-03-27 02:59:00,630:INFO:_master_model_container: 12
+2026-03-27 02:59:00,630:INFO:_display_container: 2
+2026-03-27 02:59:00,630:INFO:DecisionTreeRegressor(random_state=123)
+2026-03-27 02:59:00,630:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:00,792:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:00,792:INFO:Creating metrics dataframe
+2026-03-27 02:59:00,799:INFO:Initializing Random Forest Regressor
+2026-03-27 02:59:00,799:INFO:Total runtime is 0.14971660375595092 minutes
+2026-03-27 02:59:00,802:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:59:00,802:INFO:Initializing create_model()
+2026-03-27 02:59:00,802:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=rf, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:00,802:INFO:Checking exceptions
+2026-03-27 02:59:00,802:INFO:Importing libraries
+2026-03-27 02:59:00,802:INFO:Copying training dataset
+2026-03-27 02:59:00,806:INFO:Defining folds
+2026-03-27 02:59:00,806:INFO:Declaring metric variables
+2026-03-27 02:59:00,809:INFO:Importing untrained model
+2026-03-27 02:59:00,812:INFO:Random Forest Regressor Imported successfully
+2026-03-27 02:59:00,818:INFO:Starting cross validation
+2026-03-27 02:59:00,820:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:01,360:INFO:Calculating mean and std
+2026-03-27 02:59:01,361:INFO:Creating metrics dataframe
+2026-03-27 02:59:01,363:INFO:Uploading results into container
+2026-03-27 02:59:01,364:INFO:Uploading model into container now
+2026-03-27 02:59:01,364:INFO:_master_model_container: 13
+2026-03-27 02:59:01,365:INFO:_display_container: 2
+2026-03-27 02:59:01,365:INFO:RandomForestRegressor(n_jobs=-1, random_state=123)
+2026-03-27 02:59:01,365:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:01,530:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:01,530:INFO:Creating metrics dataframe
+2026-03-27 02:59:01,541:INFO:Initializing Extra Trees Regressor
+2026-03-27 02:59:01,541:INFO:Total runtime is 0.1620783011118571 minutes
+2026-03-27 02:59:01,544:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:59:01,544:INFO:Initializing create_model()
+2026-03-27 02:59:01,545:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=et, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:01,545:INFO:Checking exceptions
+2026-03-27 02:59:01,545:INFO:Importing libraries
+2026-03-27 02:59:01,545:INFO:Copying training dataset
+2026-03-27 02:59:01,550:INFO:Defining folds
+2026-03-27 02:59:01,550:INFO:Declaring metric variables
+2026-03-27 02:59:01,554:INFO:Importing untrained model
+2026-03-27 02:59:01,557:INFO:Extra Trees Regressor Imported successfully
+2026-03-27 02:59:01,564:INFO:Starting cross validation
+2026-03-27 02:59:01,566:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:01,994:INFO:Calculating mean and std
+2026-03-27 02:59:01,994:INFO:Creating metrics dataframe
+2026-03-27 02:59:01,995:INFO:Uploading results into container
+2026-03-27 02:59:01,996:INFO:Uploading model into container now
+2026-03-27 02:59:01,996:INFO:_master_model_container: 14
+2026-03-27 02:59:01,996:INFO:_display_container: 2
+2026-03-27 02:59:01,996:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2026-03-27 02:59:01,996:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:02,148:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:02,148:INFO:Creating metrics dataframe
+2026-03-27 02:59:02,154:INFO:Initializing AdaBoost Regressor
+2026-03-27 02:59:02,155:INFO:Total runtime is 0.1723093032836914 minutes
+2026-03-27 02:59:02,157:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:59:02,157:INFO:Initializing create_model()
+2026-03-27 02:59:02,157:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=ada, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:02,157:INFO:Checking exceptions
+2026-03-27 02:59:02,157:INFO:Importing libraries
+2026-03-27 02:59:02,158:INFO:Copying training dataset
+2026-03-27 02:59:02,161:INFO:Defining folds
+2026-03-27 02:59:02,161:INFO:Declaring metric variables
+2026-03-27 02:59:02,164:INFO:Importing untrained model
+2026-03-27 02:59:02,166:INFO:AdaBoost Regressor Imported successfully
+2026-03-27 02:59:02,172:INFO:Starting cross validation
+2026-03-27 02:59:02,174:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:02,398:INFO:Calculating mean and std
+2026-03-27 02:59:02,398:INFO:Creating metrics dataframe
+2026-03-27 02:59:02,400:INFO:Uploading results into container
+2026-03-27 02:59:02,400:INFO:Uploading model into container now
+2026-03-27 02:59:02,400:INFO:_master_model_container: 15
+2026-03-27 02:59:02,400:INFO:_display_container: 2
+2026-03-27 02:59:02,400:INFO:AdaBoostRegressor(random_state=123)
+2026-03-27 02:59:02,400:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:02,554:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:02,554:INFO:Creating metrics dataframe
+2026-03-27 02:59:02,562:INFO:Initializing Gradient Boosting Regressor
+2026-03-27 02:59:02,562:INFO:Total runtime is 0.17910064458847044 minutes
+2026-03-27 02:59:02,564:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:59:02,564:INFO:Initializing create_model()
+2026-03-27 02:59:02,564:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=gbr, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:02,564:INFO:Checking exceptions
+2026-03-27 02:59:02,564:INFO:Importing libraries
+2026-03-27 02:59:02,564:INFO:Copying training dataset
+2026-03-27 02:59:02,568:INFO:Defining folds
+2026-03-27 02:59:02,568:INFO:Declaring metric variables
+2026-03-27 02:59:02,570:INFO:Importing untrained model
+2026-03-27 02:59:02,573:INFO:Gradient Boosting Regressor Imported successfully
+2026-03-27 02:59:02,578:INFO:Starting cross validation
+2026-03-27 02:59:02,579:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:02,835:INFO:Calculating mean and std
+2026-03-27 02:59:02,836:INFO:Creating metrics dataframe
+2026-03-27 02:59:02,838:INFO:Uploading results into container
+2026-03-27 02:59:02,839:INFO:Uploading model into container now
+2026-03-27 02:59:02,839:INFO:_master_model_container: 16
+2026-03-27 02:59:02,839:INFO:_display_container: 2
+2026-03-27 02:59:02,839:INFO:GradientBoostingRegressor(random_state=123)
+2026-03-27 02:59:02,840:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:02,989:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:02,989:INFO:Creating metrics dataframe
+2026-03-27 02:59:02,996:INFO:Initializing Extreme Gradient Boosting
+2026-03-27 02:59:02,996:INFO:Total runtime is 0.186329448223114 minutes
+2026-03-27 02:59:02,998:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:59:02,998:INFO:Initializing create_model()
+2026-03-27 02:59:02,998:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=xgboost, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:02,998:INFO:Checking exceptions
+2026-03-27 02:59:02,998:INFO:Importing libraries
+2026-03-27 02:59:02,998:INFO:Copying training dataset
+2026-03-27 02:59:03,001:INFO:Defining folds
+2026-03-27 02:59:03,001:INFO:Declaring metric variables
+2026-03-27 02:59:03,004:INFO:Importing untrained model
+2026-03-27 02:59:03,007:INFO:Extreme Gradient Boosting Imported successfully
+2026-03-27 02:59:03,012:INFO:Starting cross validation
+2026-03-27 02:59:03,014:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:03,570:INFO:Calculating mean and std
+2026-03-27 02:59:03,571:INFO:Creating metrics dataframe
+2026-03-27 02:59:03,572:INFO:Uploading results into container
+2026-03-27 02:59:03,572:INFO:Uploading model into container now
+2026-03-27 02:59:03,573:INFO:_master_model_container: 17
+2026-03-27 02:59:03,573:INFO:_display_container: 2
+2026-03-27 02:59:03,573:INFO:XGBRegressor(base_score=None, booster='gbtree', callbacks=None,
+             colsample_bylevel=None, colsample_bynode=None,
+             colsample_bytree=None, device='cpu', early_stopping_rounds=None,
+             enable_categorical=False, eval_metric=None, feature_types=None,
+             gamma=None, grow_policy=None, importance_type=None,
+             interaction_constraints=None, learning_rate=None, max_bin=None,
+             max_cat_threshold=None, max_cat_to_onehot=None,
+             max_delta_step=None, max_depth=None, max_leaves=None,
+             min_child_weight=None, missing=nan, monotone_constraints=None,
+             multi_strategy=None, n_estimators=None, n_jobs=-1,
+             num_parallel_tree=None, random_state=123, ...)
+2026-03-27 02:59:03,573:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:03,724:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:03,724:INFO:Creating metrics dataframe
+2026-03-27 02:59:03,731:INFO:Initializing Light Gradient Boosting Machine
+2026-03-27 02:59:03,731:INFO:Total runtime is 0.19858870108922322 minutes
+2026-03-27 02:59:03,734:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:59:03,734:INFO:Initializing create_model()
+2026-03-27 02:59:03,734:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=lightgbm, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:03,734:INFO:Checking exceptions
+2026-03-27 02:59:03,734:INFO:Importing libraries
+2026-03-27 02:59:03,734:INFO:Copying training dataset
+2026-03-27 02:59:03,738:INFO:Defining folds
+2026-03-27 02:59:03,738:INFO:Declaring metric variables
+2026-03-27 02:59:03,741:INFO:Importing untrained model
+2026-03-27 02:59:03,743:INFO:Light Gradient Boosting Machine Imported successfully
+2026-03-27 02:59:03,748:INFO:Starting cross validation
+2026-03-27 02:59:03,750:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:11,489:INFO:Calculating mean and std
+2026-03-27 02:59:11,490:INFO:Creating metrics dataframe
+2026-03-27 02:59:11,492:INFO:Uploading results into container
+2026-03-27 02:59:11,492:INFO:Uploading model into container now
+2026-03-27 02:59:11,492:INFO:_master_model_container: 18
+2026-03-27 02:59:11,492:INFO:_display_container: 2
+2026-03-27 02:59:11,493:INFO:LGBMRegressor(n_jobs=-1, random_state=123)
+2026-03-27 02:59:11,493:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:11,685:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:11,685:INFO:Creating metrics dataframe
+2026-03-27 02:59:11,695:INFO:Initializing CatBoost Regressor
+2026-03-27 02:59:11,696:INFO:Total runtime is 0.33132515350977576 minutes
+2026-03-27 02:59:11,698:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:59:11,698:INFO:Initializing create_model()
+2026-03-27 02:59:11,698:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=catboost, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:11,698:INFO:Checking exceptions
+2026-03-27 02:59:11,698:INFO:Importing libraries
+2026-03-27 02:59:11,698:INFO:Copying training dataset
+2026-03-27 02:59:11,702:INFO:Defining folds
+2026-03-27 02:59:11,702:INFO:Declaring metric variables
+2026-03-27 02:59:11,705:INFO:Importing untrained model
+2026-03-27 02:59:11,714:INFO:CatBoost Regressor Imported successfully
+2026-03-27 02:59:11,719:INFO:Starting cross validation
+2026-03-27 02:59:11,720:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:15,306:INFO:Calculating mean and std
+2026-03-27 02:59:15,306:INFO:Creating metrics dataframe
+2026-03-27 02:59:15,308:INFO:Uploading results into container
+2026-03-27 02:59:15,309:INFO:Uploading model into container now
+2026-03-27 02:59:15,309:INFO:_master_model_container: 19
+2026-03-27 02:59:15,309:INFO:_display_container: 2
+2026-03-27 02:59:15,309:INFO:<catboost.core.CatBoostRegressor object at 0x7dcd24734ed0>
+2026-03-27 02:59:15,309:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:15,509:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:15,509:INFO:Creating metrics dataframe
+2026-03-27 02:59:15,520:INFO:Initializing Dummy Regressor
+2026-03-27 02:59:15,520:INFO:Total runtime is 0.39506096045176187 minutes
+2026-03-27 02:59:15,523:INFO:SubProcess create_model() called ==================================
+2026-03-27 02:59:15,523:INFO:Initializing create_model()
+2026-03-27 02:59:15,523:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=dummy, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7dcd232d1610>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:15,523:INFO:Checking exceptions
+2026-03-27 02:59:15,523:INFO:Importing libraries
+2026-03-27 02:59:15,523:INFO:Copying training dataset
+2026-03-27 02:59:15,529:INFO:Defining folds
+2026-03-27 02:59:15,529:INFO:Declaring metric variables
+2026-03-27 02:59:15,532:INFO:Importing untrained model
+2026-03-27 02:59:15,535:INFO:Dummy Regressor Imported successfully
+2026-03-27 02:59:15,541:INFO:Starting cross validation
+2026-03-27 02:59:15,542:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 02:59:15,815:INFO:Calculating mean and std
+2026-03-27 02:59:15,816:INFO:Creating metrics dataframe
+2026-03-27 02:59:15,818:INFO:Uploading results into container
+2026-03-27 02:59:15,819:INFO:Uploading model into container now
+2026-03-27 02:59:15,819:INFO:_master_model_container: 20
+2026-03-27 02:59:15,819:INFO:_display_container: 2
+2026-03-27 02:59:15,819:INFO:DummyRegressor()
+2026-03-27 02:59:15,819:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:16,086:INFO:SubProcess create_model() end ==================================
+2026-03-27 02:59:16,086:INFO:Creating metrics dataframe
+2026-03-27 02:59:16,100:INFO:Initializing create_model()
+2026-03-27 02:59:16,101:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7dcd27f00d50>, estimator=AdaBoostRegressor(random_state=123), fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 02:59:16,101:INFO:Checking exceptions
+2026-03-27 02:59:16,102:INFO:Importing libraries
+2026-03-27 02:59:16,102:INFO:Copying training dataset
+2026-03-27 02:59:16,105:INFO:Defining folds
+2026-03-27 02:59:16,105:INFO:Declaring metric variables
+2026-03-27 02:59:16,105:INFO:Importing untrained model
+2026-03-27 02:59:16,105:INFO:Declaring custom model
+2026-03-27 02:59:16,105:INFO:AdaBoost Regressor Imported successfully
+2026-03-27 02:59:16,106:INFO:Cross validation set to False
+2026-03-27 02:59:16,106:INFO:Fitting Model
+2026-03-27 02:59:16,206:INFO:AdaBoostRegressor(random_state=123)
+2026-03-27 02:59:16,206:INFO:create_model() successfully completed......................................
+2026-03-27 02:59:16,403:INFO:_master_model_container: 20
+2026-03-27 02:59:16,403:INFO:_display_container: 2
+2026-03-27 02:59:16,403:INFO:AdaBoostRegressor(random_state=123)
+2026-03-27 02:59:16,403:INFO:compare_models() successfully completed......................................
+2026-03-27 03:04:23,757:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 03:04:23,757:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 03:04:23,757:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 03:04:23,757:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 03:04:23,830:INFO:PyCaret RegressionExperiment
+2026-03-27 03:04:23,830:INFO:Logging name: reg-default-name
+2026-03-27 03:04:23,830:INFO:ML Usecase: MLUsecase.REGRESSION
+2026-03-27 03:04:23,830:INFO:version 3.3.2
+2026-03-27 03:04:23,830:INFO:Initializing setup()
+2026-03-27 03:04:23,830:INFO:self.USI: 8a17
+2026-03-27 03:04:23,830:INFO:self._variable_keys: {'memory', 'y_test', 'y_train', 'fold_groups_param', 'X_test', 'html_param', 'log_plots_param', 'fold_shuffle_param', 'exp_name_log', 'gpu_n_jobs_param', 'X', 'X_train', 'data', 'pipeline', 'idx', 'transform_target_param', 'n_jobs_param', '_ml_usecase', '_available_plots', 'gpu_param', 'exp_id', 'fold_generator', 'target_param', 'logging_param', 'seed', 'USI', 'y'}
+2026-03-27 03:04:23,830:INFO:Checking environment
+2026-03-27 03:04:23,830:INFO:python_version: 3.11.5
+2026-03-27 03:04:23,830:INFO:python_build: ('main', 'Sep 11 2023 13:54:46')
+2026-03-27 03:04:23,830:INFO:machine: x86_64
+2026-03-27 03:04:23,830:INFO:platform: Linux-6.8.0-106-generic-x86_64-with-glibc2.39
+2026-03-27 03:04:23,830:INFO:Memory: svmem(total=67167109120, available=55033761792, percent=18.1, used=10684547072, free=49375162368, active=11653554176, inactive=4024774656, buffers=622284800, cached=6485114880, shared=699916288, slab=901771264)
+2026-03-27 03:04:23,831:INFO:Physical Core: 6
+2026-03-27 03:04:23,831:INFO:Logical Core: 12
+2026-03-27 03:04:23,831:INFO:Checking libraries
+2026-03-27 03:04:23,831:INFO:System:
+2026-03-27 03:04:23,831:INFO:    python: 3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]
+2026-03-27 03:04:23,831:INFO:executable: /home/agbor/anaconda3/envs/tf/bin/python
+2026-03-27 03:04:23,831:INFO:   machine: Linux-6.8.0-106-generic-x86_64-with-glibc2.39
+2026-03-27 03:04:23,831:INFO:PyCaret required dependencies:
+2026-03-27 03:04:23,833:INFO:                 pip: 24.2
+2026-03-27 03:04:23,833:INFO:          setuptools: 72.1.0
+2026-03-27 03:04:23,833:INFO:             pycaret: 3.3.2
+2026-03-27 03:04:23,833:INFO:             IPython: 8.25.0
+2026-03-27 03:04:23,833:INFO:          ipywidgets: 8.1.5
+2026-03-27 03:04:23,833:INFO:                tqdm: 4.67.0
+2026-03-27 03:04:23,833:INFO:               numpy: 1.26.4
+2026-03-27 03:04:23,833:INFO:              pandas: 2.1.4
+2026-03-27 03:04:23,833:INFO:              jinja2: 3.1.4
+2026-03-27 03:04:23,833:INFO:               scipy: 1.11.4
+2026-03-27 03:04:23,833:INFO:              joblib: 1.3.2
+2026-03-27 03:04:23,833:INFO:             sklearn: 1.4.2
+2026-03-27 03:04:23,833:INFO:                pyod: 2.0.2
+2026-03-27 03:04:23,833:INFO:            imblearn: 0.12.4
+2026-03-27 03:04:23,833:INFO:   category_encoders: 2.6.3
+2026-03-27 03:04:23,833:INFO:            lightgbm: 4.5.0
+2026-03-27 03:04:23,833:INFO:               numba: 0.58.1
+2026-03-27 03:04:23,833:INFO:            requests: 2.32.3
+2026-03-27 03:04:23,833:INFO:          matplotlib: 3.7.5
+2026-03-27 03:04:23,833:INFO:          scikitplot: 0.3.7
+2026-03-27 03:04:23,833:INFO:         yellowbrick: 1.5
+2026-03-27 03:04:23,833:INFO:              plotly: 5.24.1
+2026-03-27 03:04:23,833:INFO:    plotly-resampler: Not installed
+2026-03-27 03:04:23,833:INFO:             kaleido: 0.2.1
+2026-03-27 03:04:23,833:INFO:           schemdraw: 0.15
+2026-03-27 03:04:23,833:INFO:         statsmodels: 0.14.2
+2026-03-27 03:04:23,833:INFO:              sktime: 0.26.0
+2026-03-27 03:04:23,833:INFO:               tbats: 1.1.3
+2026-03-27 03:04:23,833:INFO:            pmdarima: 2.0.4
+2026-03-27 03:04:23,833:INFO:              psutil: 5.9.0
+2026-03-27 03:04:23,833:INFO:          markupsafe: 2.1.3
+2026-03-27 03:04:23,833:INFO:             pickle5: Not installed
+2026-03-27 03:04:23,833:INFO:         cloudpickle: 3.1.1
+2026-03-27 03:04:23,833:INFO:         deprecation: 2.1.0
+2026-03-27 03:04:23,833:INFO:              xxhash: 3.5.0
+2026-03-27 03:04:23,833:INFO:           wurlitzer: 3.1.1
+2026-03-27 03:04:23,833:INFO:PyCaret optional dependencies:
+2026-03-27 03:04:23,842:INFO:                shap: 0.46.0
+2026-03-27 03:04:23,842:INFO:           interpret: 0.7.3
+2026-03-27 03:04:23,842:INFO:                umap: Not installed
+2026-03-27 03:04:23,842:INFO:     ydata_profiling: 4.16.1
+2026-03-27 03:04:23,842:INFO:  explainerdashboard: Not installed
+2026-03-27 03:04:23,842:INFO:             autoviz: Not installed
+2026-03-27 03:04:23,842:INFO:           fairlearn: Not installed
+2026-03-27 03:04:23,842:INFO:          deepchecks: Not installed
+2026-03-27 03:04:23,842:INFO:             xgboost: 2.1.3
+2026-03-27 03:04:23,842:INFO:            catboost: 1.2.7
+2026-03-27 03:04:23,842:INFO:              kmodes: Not installed
+2026-03-27 03:04:23,842:INFO:             mlxtend: Not installed
+2026-03-27 03:04:23,842:INFO:       statsforecast: Not installed
+2026-03-27 03:04:23,842:INFO:        tune_sklearn: Not installed
+2026-03-27 03:04:23,842:INFO:                 ray: Not installed
+2026-03-27 03:04:23,842:INFO:            hyperopt: Not installed
+2026-03-27 03:04:23,842:INFO:              optuna: 4.4.0
+2026-03-27 03:04:23,842:INFO:               skopt: 0.10.2
+2026-03-27 03:04:23,842:INFO:              mlflow: Not installed
+2026-03-27 03:04:23,842:INFO:              gradio: Not installed
+2026-03-27 03:04:23,842:INFO:             fastapi: Not installed
+2026-03-27 03:04:23,842:INFO:             uvicorn: Not installed
+2026-03-27 03:04:23,842:INFO:              m2cgen: Not installed
+2026-03-27 03:04:23,842:INFO:           evidently: Not installed
+2026-03-27 03:04:23,842:INFO:               fugue: Not installed
+2026-03-27 03:04:23,842:INFO:           streamlit: Not installed
+2026-03-27 03:04:23,842:INFO:             prophet: Not installed
+2026-03-27 03:04:23,842:INFO:None
+2026-03-27 03:04:23,842:INFO:Set up data.
+2026-03-27 03:04:23,846:INFO:Set up folding strategy.
+2026-03-27 03:04:23,846:INFO:Set up train/test split.
+2026-03-27 03:04:23,849:INFO:Set up index.
+2026-03-27 03:04:23,849:INFO:Assigning column types.
+2026-03-27 03:04:23,852:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2026-03-27 03:04:23,852:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,855:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,858:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,895:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,923:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,924:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:23,926:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:23,926:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,929:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,932:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,968:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,996:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:04:23,996:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:23,998:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:23,998:INFO:Engine successfully changes for model 'lasso' to 'sklearn'.
+2026-03-27 03:04:24,001:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,004:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,041:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,068:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,068:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,070:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,073:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,076:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,112:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,140:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,140:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,142:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,142:INFO:Engine successfully changes for model 'ridge' to 'sklearn'.
+2026-03-27 03:04:24,148:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,184:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,212:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,213:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,214:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,220:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,257:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,284:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,285:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,286:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,287:INFO:Engine successfully changes for model 'en' to 'sklearn'.
+2026-03-27 03:04:24,328:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,356:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,356:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,358:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,399:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,428:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,428:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,431:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,431:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2026-03-27 03:04:24,490:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,522:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,524:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,567:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:04:24,598:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,600:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,600:INFO:Engine successfully changes for model 'svm' to 'sklearn'.
+2026-03-27 03:04:24,676:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,678:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,748:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:24,750:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:24,751:INFO:Preparing preprocessing pipeline...
+2026-03-27 03:04:24,751:INFO:Set up simple imputation.
+2026-03-27 03:04:24,754:INFO:Set up encoding of ordinal features.
+2026-03-27 03:04:24,755:INFO:Set up encoding of categorical features.
+2026-03-27 03:04:24,817:INFO:Finished creating preprocessing pipeline.
+2026-03-27 03:04:24,841:INFO:Pipeline: Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['app_usage_time', 'screen_time',
+                                             'battery_drain',
+                                             'num_apps_installed', 'age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['device_model', 'os', 'gender',
+                                             'user_behaviour'],
+                                    transformer=SimpleImputer(strategy='most_f...
+                                                               mapping=[{'col': 'os',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Android    0
+iOS        1
+NaN       -1
+dtype: int64},
+                                                                        {'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Female    0
+Male      1
+NaN      -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['device_model', 'user_behaviour'],
+                                    transformer=OneHotEncoder(cols=['device_model',
+                                                                    'user_behaviour'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True)))])
+2026-03-27 03:04:24,842:INFO:Creating final display dataframe.
+2026-03-27 03:04:24,996:INFO:Setup _display_container:                     Description             Value
+0                    Session id               123
+1                        Target        data_usage
+2                   Target type        Regression
+3           Original data shape         (700, 10)
+4        Transformed data shape         (700, 18)
+5   Transformed train set shape         (489, 18)
+6    Transformed test set shape         (211, 18)
+7              Numeric features                 5
+8          Categorical features                 4
+9                    Preprocess              True
+10              Imputation type            simple
+11           Numeric imputation              mean
+12       Categorical imputation              mode
+13     Maximum one-hot encoding                25
+14              Encoding method              None
+15               Fold Generator             KFold
+16                  Fold Number                10
+17                     CPU Jobs                -1
+18                      Use GPU             False
+19               Log Experiment             False
+20              Experiment Name  reg-default-name
+21                          USI              8a17
+2026-03-27 03:04:25,069:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:25,071:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:25,140:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:04:25,141:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:04:25,142:INFO:setup() successfully completed in 1.31s...............
+2026-03-27 03:04:25,149:INFO:Initializing compare_models()
+2026-03-27 03:04:25,149:INFO:compare_models(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, include=None, exclude=None, fold=None, round=4, cross_validation=True, sort=R2, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, 'include': None, 'exclude': None, 'fold': None, 'round': 4, 'cross_validation': True, 'sort': 'R2', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.regression.oop.RegressionExperiment'>})
+2026-03-27 03:04:25,149:INFO:Checking exceptions
+2026-03-27 03:04:25,152:INFO:Preparing display monitor
+2026-03-27 03:04:25,171:INFO:Initializing Linear Regression
+2026-03-27 03:04:25,171:INFO:Total runtime is 2.9802322387695312e-06 minutes
+2026-03-27 03:04:25,174:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:25,175:INFO:Initializing create_model()
+2026-03-27 03:04:25,175:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=lr, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:25,175:INFO:Checking exceptions
+2026-03-27 03:04:25,175:INFO:Importing libraries
+2026-03-27 03:04:25,175:INFO:Copying training dataset
+2026-03-27 03:04:25,178:INFO:Defining folds
+2026-03-27 03:04:25,178:INFO:Declaring metric variables
+2026-03-27 03:04:25,180:INFO:Importing untrained model
+2026-03-27 03:04:25,183:INFO:Linear Regression Imported successfully
+2026-03-27 03:04:25,189:INFO:Starting cross validation
+2026-03-27 03:04:25,192:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:28,458:INFO:Calculating mean and std
+2026-03-27 03:04:28,460:INFO:Creating metrics dataframe
+2026-03-27 03:04:28,462:INFO:Uploading results into container
+2026-03-27 03:04:28,462:INFO:Uploading model into container now
+2026-03-27 03:04:28,463:INFO:_master_model_container: 1
+2026-03-27 03:04:28,463:INFO:_display_container: 2
+2026-03-27 03:04:28,463:INFO:LinearRegression(n_jobs=-1)
+2026-03-27 03:04:28,463:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:28,599:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:28,599:INFO:Creating metrics dataframe
+2026-03-27 03:04:28,604:INFO:Initializing Lasso Regression
+2026-03-27 03:04:28,604:INFO:Total runtime is 0.057210930188496906 minutes
+2026-03-27 03:04:28,607:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:28,607:INFO:Initializing create_model()
+2026-03-27 03:04:28,607:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=lasso, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:28,608:INFO:Checking exceptions
+2026-03-27 03:04:28,608:INFO:Importing libraries
+2026-03-27 03:04:28,608:INFO:Copying training dataset
+2026-03-27 03:04:28,612:INFO:Defining folds
+2026-03-27 03:04:28,612:INFO:Declaring metric variables
+2026-03-27 03:04:28,614:INFO:Importing untrained model
+2026-03-27 03:04:28,617:INFO:Lasso Regression Imported successfully
+2026-03-27 03:04:28,621:INFO:Starting cross validation
+2026-03-27 03:04:28,623:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:30,286:INFO:Calculating mean and std
+2026-03-27 03:04:30,287:INFO:Creating metrics dataframe
+2026-03-27 03:04:30,288:INFO:Uploading results into container
+2026-03-27 03:04:30,289:INFO:Uploading model into container now
+2026-03-27 03:04:30,289:INFO:_master_model_container: 2
+2026-03-27 03:04:30,289:INFO:_display_container: 2
+2026-03-27 03:04:30,289:INFO:Lasso(random_state=123)
+2026-03-27 03:04:30,289:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:30,395:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:30,395:INFO:Creating metrics dataframe
+2026-03-27 03:04:30,400:INFO:Initializing Ridge Regression
+2026-03-27 03:04:30,400:INFO:Total runtime is 0.08714514176050822 minutes
+2026-03-27 03:04:30,402:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:30,402:INFO:Initializing create_model()
+2026-03-27 03:04:30,402:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=ridge, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:30,403:INFO:Checking exceptions
+2026-03-27 03:04:30,403:INFO:Importing libraries
+2026-03-27 03:04:30,403:INFO:Copying training dataset
+2026-03-27 03:04:30,406:INFO:Defining folds
+2026-03-27 03:04:30,406:INFO:Declaring metric variables
+2026-03-27 03:04:30,408:INFO:Importing untrained model
+2026-03-27 03:04:30,411:INFO:Ridge Regression Imported successfully
+2026-03-27 03:04:30,415:INFO:Starting cross validation
+2026-03-27 03:04:30,416:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:30,548:INFO:Calculating mean and std
+2026-03-27 03:04:30,549:INFO:Creating metrics dataframe
+2026-03-27 03:04:30,551:INFO:Uploading results into container
+2026-03-27 03:04:30,551:INFO:Uploading model into container now
+2026-03-27 03:04:30,551:INFO:_master_model_container: 3
+2026-03-27 03:04:30,551:INFO:_display_container: 2
+2026-03-27 03:04:30,552:INFO:Ridge(random_state=123)
+2026-03-27 03:04:30,552:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:30,656:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:30,657:INFO:Creating metrics dataframe
+2026-03-27 03:04:30,661:INFO:Initializing Elastic Net
+2026-03-27 03:04:30,661:INFO:Total runtime is 0.09149419069290161 minutes
+2026-03-27 03:04:30,663:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:30,663:INFO:Initializing create_model()
+2026-03-27 03:04:30,663:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=en, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:30,663:INFO:Checking exceptions
+2026-03-27 03:04:30,663:INFO:Importing libraries
+2026-03-27 03:04:30,663:INFO:Copying training dataset
+2026-03-27 03:04:30,668:INFO:Defining folds
+2026-03-27 03:04:30,668:INFO:Declaring metric variables
+2026-03-27 03:04:30,670:INFO:Importing untrained model
+2026-03-27 03:04:30,672:INFO:Elastic Net Imported successfully
+2026-03-27 03:04:30,677:INFO:Starting cross validation
+2026-03-27 03:04:30,678:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:30,813:INFO:Calculating mean and std
+2026-03-27 03:04:30,814:INFO:Creating metrics dataframe
+2026-03-27 03:04:30,817:INFO:Uploading results into container
+2026-03-27 03:04:30,818:INFO:Uploading model into container now
+2026-03-27 03:04:30,818:INFO:_master_model_container: 4
+2026-03-27 03:04:30,818:INFO:_display_container: 2
+2026-03-27 03:04:30,819:INFO:ElasticNet(random_state=123)
+2026-03-27 03:04:30,819:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:30,921:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:30,921:INFO:Creating metrics dataframe
+2026-03-27 03:04:30,926:INFO:Initializing Least Angle Regression
+2026-03-27 03:04:30,926:INFO:Total runtime is 0.09591345389684042 minutes
+2026-03-27 03:04:30,928:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:30,928:INFO:Initializing create_model()
+2026-03-27 03:04:30,928:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=lar, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:30,928:INFO:Checking exceptions
+2026-03-27 03:04:30,928:INFO:Importing libraries
+2026-03-27 03:04:30,928:INFO:Copying training dataset
+2026-03-27 03:04:30,932:INFO:Defining folds
+2026-03-27 03:04:30,932:INFO:Declaring metric variables
+2026-03-27 03:04:30,934:INFO:Importing untrained model
+2026-03-27 03:04:30,937:INFO:Least Angle Regression Imported successfully
+2026-03-27 03:04:30,941:INFO:Starting cross validation
+2026-03-27 03:04:30,942:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:31,003:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_least_angle.py:688: ConvergenceWarning: Regressors in active set degenerate. Dropping a regressor, after 20 iterations, i.e. alpha=1.048e+01, with an active set of 16 regressors, and the smallest cholesky pivot element being 2.220e-16. Reduce max_iter or increase eps parameters.
+  warnings.warn(
+
+2026-03-27 03:04:31,076:INFO:Calculating mean and std
+2026-03-27 03:04:31,077:INFO:Creating metrics dataframe
+2026-03-27 03:04:31,079:INFO:Uploading results into container
+2026-03-27 03:04:31,079:INFO:Uploading model into container now
+2026-03-27 03:04:31,079:INFO:_master_model_container: 5
+2026-03-27 03:04:31,079:INFO:_display_container: 2
+2026-03-27 03:04:31,079:INFO:Lars(random_state=123)
+2026-03-27 03:04:31,079:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:31,188:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:31,188:INFO:Creating metrics dataframe
+2026-03-27 03:04:31,193:INFO:Initializing Lasso Least Angle Regression
+2026-03-27 03:04:31,193:INFO:Total runtime is 0.10036397377649943 minutes
+2026-03-27 03:04:31,195:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:31,195:INFO:Initializing create_model()
+2026-03-27 03:04:31,195:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=llar, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:31,195:INFO:Checking exceptions
+2026-03-27 03:04:31,195:INFO:Importing libraries
+2026-03-27 03:04:31,195:INFO:Copying training dataset
+2026-03-27 03:04:31,199:INFO:Defining folds
+2026-03-27 03:04:31,199:INFO:Declaring metric variables
+2026-03-27 03:04:31,202:INFO:Importing untrained model
+2026-03-27 03:04:31,204:INFO:Lasso Least Angle Regression Imported successfully
+2026-03-27 03:04:31,208:INFO:Starting cross validation
+2026-03-27 03:04:31,209:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:31,340:INFO:Calculating mean and std
+2026-03-27 03:04:31,341:INFO:Creating metrics dataframe
+2026-03-27 03:04:31,343:INFO:Uploading results into container
+2026-03-27 03:04:31,343:INFO:Uploading model into container now
+2026-03-27 03:04:31,343:INFO:_master_model_container: 6
+2026-03-27 03:04:31,343:INFO:_display_container: 2
+2026-03-27 03:04:31,343:INFO:LassoLars(random_state=123)
+2026-03-27 03:04:31,343:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:31,445:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:31,445:INFO:Creating metrics dataframe
+2026-03-27 03:04:31,450:INFO:Initializing Orthogonal Matching Pursuit
+2026-03-27 03:04:31,450:INFO:Total runtime is 0.10464423497517904 minutes
+2026-03-27 03:04:31,452:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:31,452:INFO:Initializing create_model()
+2026-03-27 03:04:31,452:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=omp, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:31,452:INFO:Checking exceptions
+2026-03-27 03:04:31,452:INFO:Importing libraries
+2026-03-27 03:04:31,452:INFO:Copying training dataset
+2026-03-27 03:04:31,456:INFO:Defining folds
+2026-03-27 03:04:31,456:INFO:Declaring metric variables
+2026-03-27 03:04:31,458:INFO:Importing untrained model
+2026-03-27 03:04:31,460:INFO:Orthogonal Matching Pursuit Imported successfully
+2026-03-27 03:04:31,465:INFO:Starting cross validation
+2026-03-27 03:04:31,466:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:31,598:INFO:Calculating mean and std
+2026-03-27 03:04:31,598:INFO:Creating metrics dataframe
+2026-03-27 03:04:31,600:INFO:Uploading results into container
+2026-03-27 03:04:31,600:INFO:Uploading model into container now
+2026-03-27 03:04:31,600:INFO:_master_model_container: 7
+2026-03-27 03:04:31,600:INFO:_display_container: 2
+2026-03-27 03:04:31,600:INFO:OrthogonalMatchingPursuit()
+2026-03-27 03:04:31,600:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:31,703:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:31,703:INFO:Creating metrics dataframe
+2026-03-27 03:04:31,709:INFO:Initializing Bayesian Ridge
+2026-03-27 03:04:31,709:INFO:Total runtime is 0.10895792643229167 minutes
+2026-03-27 03:04:31,711:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:31,711:INFO:Initializing create_model()
+2026-03-27 03:04:31,711:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=br, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:31,711:INFO:Checking exceptions
+2026-03-27 03:04:31,711:INFO:Importing libraries
+2026-03-27 03:04:31,711:INFO:Copying training dataset
+2026-03-27 03:04:31,716:INFO:Defining folds
+2026-03-27 03:04:31,716:INFO:Declaring metric variables
+2026-03-27 03:04:31,718:INFO:Importing untrained model
+2026-03-27 03:04:31,720:INFO:Bayesian Ridge Imported successfully
+2026-03-27 03:04:31,724:INFO:Starting cross validation
+2026-03-27 03:04:31,725:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:31,862:INFO:Calculating mean and std
+2026-03-27 03:04:31,863:INFO:Creating metrics dataframe
+2026-03-27 03:04:31,864:INFO:Uploading results into container
+2026-03-27 03:04:31,865:INFO:Uploading model into container now
+2026-03-27 03:04:31,865:INFO:_master_model_container: 8
+2026-03-27 03:04:31,865:INFO:_display_container: 2
+2026-03-27 03:04:31,865:INFO:BayesianRidge()
+2026-03-27 03:04:31,865:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:31,968:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:31,968:INFO:Creating metrics dataframe
+2026-03-27 03:04:31,973:INFO:Initializing Passive Aggressive Regressor
+2026-03-27 03:04:31,973:INFO:Total runtime is 0.11336984634399415 minutes
+2026-03-27 03:04:31,975:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:31,975:INFO:Initializing create_model()
+2026-03-27 03:04:31,975:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=par, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:31,976:INFO:Checking exceptions
+2026-03-27 03:04:31,976:INFO:Importing libraries
+2026-03-27 03:04:31,976:INFO:Copying training dataset
+2026-03-27 03:04:31,979:INFO:Defining folds
+2026-03-27 03:04:31,979:INFO:Declaring metric variables
+2026-03-27 03:04:31,981:INFO:Importing untrained model
+2026-03-27 03:04:31,984:INFO:Passive Aggressive Regressor Imported successfully
+2026-03-27 03:04:31,989:INFO:Starting cross validation
+2026-03-27 03:04:31,990:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:32,119:INFO:Calculating mean and std
+2026-03-27 03:04:32,120:INFO:Creating metrics dataframe
+2026-03-27 03:04:32,122:INFO:Uploading results into container
+2026-03-27 03:04:32,122:INFO:Uploading model into container now
+2026-03-27 03:04:32,122:INFO:_master_model_container: 9
+2026-03-27 03:04:32,122:INFO:_display_container: 2
+2026-03-27 03:04:32,122:INFO:PassiveAggressiveRegressor(random_state=123)
+2026-03-27 03:04:32,123:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:32,231:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:32,231:INFO:Creating metrics dataframe
+2026-03-27 03:04:32,236:INFO:Initializing Huber Regressor
+2026-03-27 03:04:32,236:INFO:Total runtime is 0.11774663130442302 minutes
+2026-03-27 03:04:32,238:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:32,238:INFO:Initializing create_model()
+2026-03-27 03:04:32,238:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=huber, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:32,238:INFO:Checking exceptions
+2026-03-27 03:04:32,238:INFO:Importing libraries
+2026-03-27 03:04:32,238:INFO:Copying training dataset
+2026-03-27 03:04:32,242:INFO:Defining folds
+2026-03-27 03:04:32,242:INFO:Declaring metric variables
+2026-03-27 03:04:32,244:INFO:Importing untrained model
+2026-03-27 03:04:32,247:INFO:Huber Regressor Imported successfully
+2026-03-27 03:04:32,251:INFO:Starting cross validation
+2026-03-27 03:04:32,253:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:32,352:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,363:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,368:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,372:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,390:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,392:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,399:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,421:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,422:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,431:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:04:32,459:INFO:Calculating mean and std
+2026-03-27 03:04:32,460:INFO:Creating metrics dataframe
+2026-03-27 03:04:32,462:INFO:Uploading results into container
+2026-03-27 03:04:32,462:INFO:Uploading model into container now
+2026-03-27 03:04:32,462:INFO:_master_model_container: 10
+2026-03-27 03:04:32,462:INFO:_display_container: 2
+2026-03-27 03:04:32,463:INFO:HuberRegressor()
+2026-03-27 03:04:32,463:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:32,570:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:32,570:INFO:Creating metrics dataframe
+2026-03-27 03:04:32,576:INFO:Initializing K Neighbors Regressor
+2026-03-27 03:04:32,576:INFO:Total runtime is 0.12340956528981527 minutes
+2026-03-27 03:04:32,579:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:32,579:INFO:Initializing create_model()
+2026-03-27 03:04:32,579:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=knn, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:32,579:INFO:Checking exceptions
+2026-03-27 03:04:32,579:INFO:Importing libraries
+2026-03-27 03:04:32,579:INFO:Copying training dataset
+2026-03-27 03:04:32,582:INFO:Defining folds
+2026-03-27 03:04:32,583:INFO:Declaring metric variables
+2026-03-27 03:04:32,585:INFO:Importing untrained model
+2026-03-27 03:04:32,587:INFO:K Neighbors Regressor Imported successfully
+2026-03-27 03:04:32,591:INFO:Starting cross validation
+2026-03-27 03:04:32,592:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:32,763:INFO:Calculating mean and std
+2026-03-27 03:04:32,763:INFO:Creating metrics dataframe
+2026-03-27 03:04:32,764:INFO:Uploading results into container
+2026-03-27 03:04:32,765:INFO:Uploading model into container now
+2026-03-27 03:04:32,765:INFO:_master_model_container: 11
+2026-03-27 03:04:32,765:INFO:_display_container: 2
+2026-03-27 03:04:32,765:INFO:KNeighborsRegressor(n_jobs=-1)
+2026-03-27 03:04:32,765:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:32,872:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:32,872:INFO:Creating metrics dataframe
+2026-03-27 03:04:32,878:INFO:Initializing Decision Tree Regressor
+2026-03-27 03:04:32,878:INFO:Total runtime is 0.12845281759897867 minutes
+2026-03-27 03:04:32,881:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:32,881:INFO:Initializing create_model()
+2026-03-27 03:04:32,881:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=dt, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:32,881:INFO:Checking exceptions
+2026-03-27 03:04:32,881:INFO:Importing libraries
+2026-03-27 03:04:32,881:INFO:Copying training dataset
+2026-03-27 03:04:32,884:INFO:Defining folds
+2026-03-27 03:04:32,884:INFO:Declaring metric variables
+2026-03-27 03:04:32,886:INFO:Importing untrained model
+2026-03-27 03:04:32,888:INFO:Decision Tree Regressor Imported successfully
+2026-03-27 03:04:32,893:INFO:Starting cross validation
+2026-03-27 03:04:32,894:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:33,022:INFO:Calculating mean and std
+2026-03-27 03:04:33,023:INFO:Creating metrics dataframe
+2026-03-27 03:04:33,024:INFO:Uploading results into container
+2026-03-27 03:04:33,024:INFO:Uploading model into container now
+2026-03-27 03:04:33,025:INFO:_master_model_container: 12
+2026-03-27 03:04:33,025:INFO:_display_container: 2
+2026-03-27 03:04:33,025:INFO:DecisionTreeRegressor(random_state=123)
+2026-03-27 03:04:33,025:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:33,127:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:33,127:INFO:Creating metrics dataframe
+2026-03-27 03:04:33,133:INFO:Initializing Random Forest Regressor
+2026-03-27 03:04:33,133:INFO:Total runtime is 0.13269018332163493 minutes
+2026-03-27 03:04:33,135:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:33,135:INFO:Initializing create_model()
+2026-03-27 03:04:33,135:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=rf, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:33,135:INFO:Checking exceptions
+2026-03-27 03:04:33,135:INFO:Importing libraries
+2026-03-27 03:04:33,135:INFO:Copying training dataset
+2026-03-27 03:04:33,139:INFO:Defining folds
+2026-03-27 03:04:33,139:INFO:Declaring metric variables
+2026-03-27 03:04:33,141:INFO:Importing untrained model
+2026-03-27 03:04:33,144:INFO:Random Forest Regressor Imported successfully
+2026-03-27 03:04:33,149:INFO:Starting cross validation
+2026-03-27 03:04:33,150:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:33,623:INFO:Calculating mean and std
+2026-03-27 03:04:33,624:INFO:Creating metrics dataframe
+2026-03-27 03:04:33,626:INFO:Uploading results into container
+2026-03-27 03:04:33,626:INFO:Uploading model into container now
+2026-03-27 03:04:33,626:INFO:_master_model_container: 13
+2026-03-27 03:04:33,626:INFO:_display_container: 2
+2026-03-27 03:04:33,626:INFO:RandomForestRegressor(n_jobs=-1, random_state=123)
+2026-03-27 03:04:33,626:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:33,736:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:33,737:INFO:Creating metrics dataframe
+2026-03-27 03:04:33,744:INFO:Initializing Extra Trees Regressor
+2026-03-27 03:04:33,744:INFO:Total runtime is 0.1428843379020691 minutes
+2026-03-27 03:04:33,746:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:33,746:INFO:Initializing create_model()
+2026-03-27 03:04:33,746:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=et, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:33,747:INFO:Checking exceptions
+2026-03-27 03:04:33,747:INFO:Importing libraries
+2026-03-27 03:04:33,747:INFO:Copying training dataset
+2026-03-27 03:04:33,750:INFO:Defining folds
+2026-03-27 03:04:33,750:INFO:Declaring metric variables
+2026-03-27 03:04:33,752:INFO:Importing untrained model
+2026-03-27 03:04:33,755:INFO:Extra Trees Regressor Imported successfully
+2026-03-27 03:04:33,760:INFO:Starting cross validation
+2026-03-27 03:04:33,762:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:34,181:INFO:Calculating mean and std
+2026-03-27 03:04:34,181:INFO:Creating metrics dataframe
+2026-03-27 03:04:34,183:INFO:Uploading results into container
+2026-03-27 03:04:34,184:INFO:Uploading model into container now
+2026-03-27 03:04:34,184:INFO:_master_model_container: 14
+2026-03-27 03:04:34,184:INFO:_display_container: 2
+2026-03-27 03:04:34,184:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2026-03-27 03:04:34,184:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:34,292:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:34,292:INFO:Creating metrics dataframe
+2026-03-27 03:04:34,299:INFO:Initializing AdaBoost Regressor
+2026-03-27 03:04:34,299:INFO:Total runtime is 0.15212478240331012 minutes
+2026-03-27 03:04:34,301:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:34,301:INFO:Initializing create_model()
+2026-03-27 03:04:34,301:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=ada, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:34,301:INFO:Checking exceptions
+2026-03-27 03:04:34,301:INFO:Importing libraries
+2026-03-27 03:04:34,301:INFO:Copying training dataset
+2026-03-27 03:04:34,305:INFO:Defining folds
+2026-03-27 03:04:34,305:INFO:Declaring metric variables
+2026-03-27 03:04:34,308:INFO:Importing untrained model
+2026-03-27 03:04:34,310:INFO:AdaBoost Regressor Imported successfully
+2026-03-27 03:04:34,314:INFO:Starting cross validation
+2026-03-27 03:04:34,315:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:34,541:INFO:Calculating mean and std
+2026-03-27 03:04:34,542:INFO:Creating metrics dataframe
+2026-03-27 03:04:34,543:INFO:Uploading results into container
+2026-03-27 03:04:34,544:INFO:Uploading model into container now
+2026-03-27 03:04:34,544:INFO:_master_model_container: 15
+2026-03-27 03:04:34,544:INFO:_display_container: 2
+2026-03-27 03:04:34,544:INFO:AdaBoostRegressor(random_state=123)
+2026-03-27 03:04:34,544:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:34,647:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:34,647:INFO:Creating metrics dataframe
+2026-03-27 03:04:34,653:INFO:Initializing Gradient Boosting Regressor
+2026-03-27 03:04:34,653:INFO:Total runtime is 0.15803671280543008 minutes
+2026-03-27 03:04:34,656:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:34,656:INFO:Initializing create_model()
+2026-03-27 03:04:34,656:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=gbr, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:34,656:INFO:Checking exceptions
+2026-03-27 03:04:34,656:INFO:Importing libraries
+2026-03-27 03:04:34,656:INFO:Copying training dataset
+2026-03-27 03:04:34,659:INFO:Defining folds
+2026-03-27 03:04:34,659:INFO:Declaring metric variables
+2026-03-27 03:04:34,661:INFO:Importing untrained model
+2026-03-27 03:04:34,664:INFO:Gradient Boosting Regressor Imported successfully
+2026-03-27 03:04:34,668:INFO:Starting cross validation
+2026-03-27 03:04:34,669:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:34,935:INFO:Calculating mean and std
+2026-03-27 03:04:34,936:INFO:Creating metrics dataframe
+2026-03-27 03:04:34,937:INFO:Uploading results into container
+2026-03-27 03:04:34,937:INFO:Uploading model into container now
+2026-03-27 03:04:34,938:INFO:_master_model_container: 16
+2026-03-27 03:04:34,938:INFO:_display_container: 2
+2026-03-27 03:04:34,938:INFO:GradientBoostingRegressor(random_state=123)
+2026-03-27 03:04:34,938:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:35,044:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:35,044:INFO:Creating metrics dataframe
+2026-03-27 03:04:35,051:INFO:Initializing Extreme Gradient Boosting
+2026-03-27 03:04:35,051:INFO:Total runtime is 0.1646665851275126 minutes
+2026-03-27 03:04:35,054:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:35,054:INFO:Initializing create_model()
+2026-03-27 03:04:35,054:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=xgboost, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:35,054:INFO:Checking exceptions
+2026-03-27 03:04:35,055:INFO:Importing libraries
+2026-03-27 03:04:35,055:INFO:Copying training dataset
+2026-03-27 03:04:35,059:INFO:Defining folds
+2026-03-27 03:04:35,059:INFO:Declaring metric variables
+2026-03-27 03:04:35,063:INFO:Importing untrained model
+2026-03-27 03:04:35,067:INFO:Extreme Gradient Boosting Imported successfully
+2026-03-27 03:04:35,073:INFO:Starting cross validation
+2026-03-27 03:04:35,075:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:35,598:INFO:Calculating mean and std
+2026-03-27 03:04:35,598:INFO:Creating metrics dataframe
+2026-03-27 03:04:35,600:INFO:Uploading results into container
+2026-03-27 03:04:35,601:INFO:Uploading model into container now
+2026-03-27 03:04:35,601:INFO:_master_model_container: 17
+2026-03-27 03:04:35,601:INFO:_display_container: 2
+2026-03-27 03:04:35,602:INFO:XGBRegressor(base_score=None, booster='gbtree', callbacks=None,
+             colsample_bylevel=None, colsample_bynode=None,
+             colsample_bytree=None, device='cpu', early_stopping_rounds=None,
+             enable_categorical=False, eval_metric=None, feature_types=None,
+             gamma=None, grow_policy=None, importance_type=None,
+             interaction_constraints=None, learning_rate=None, max_bin=None,
+             max_cat_threshold=None, max_cat_to_onehot=None,
+             max_delta_step=None, max_depth=None, max_leaves=None,
+             min_child_weight=None, missing=nan, monotone_constraints=None,
+             multi_strategy=None, n_estimators=None, n_jobs=-1,
+             num_parallel_tree=None, random_state=123, ...)
+2026-03-27 03:04:35,602:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:35,706:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:35,706:INFO:Creating metrics dataframe
+2026-03-27 03:04:35,712:INFO:Initializing Light Gradient Boosting Machine
+2026-03-27 03:04:35,712:INFO:Total runtime is 0.17568440039952593 minutes
+2026-03-27 03:04:35,714:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:35,715:INFO:Initializing create_model()
+2026-03-27 03:04:35,715:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=lightgbm, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:35,715:INFO:Checking exceptions
+2026-03-27 03:04:35,715:INFO:Importing libraries
+2026-03-27 03:04:35,715:INFO:Copying training dataset
+2026-03-27 03:04:35,719:INFO:Defining folds
+2026-03-27 03:04:35,719:INFO:Declaring metric variables
+2026-03-27 03:04:35,721:INFO:Importing untrained model
+2026-03-27 03:04:35,724:INFO:Light Gradient Boosting Machine Imported successfully
+2026-03-27 03:04:35,728:INFO:Starting cross validation
+2026-03-27 03:04:35,729:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:43,078:INFO:Calculating mean and std
+2026-03-27 03:04:43,079:INFO:Creating metrics dataframe
+2026-03-27 03:04:43,080:INFO:Uploading results into container
+2026-03-27 03:04:43,081:INFO:Uploading model into container now
+2026-03-27 03:04:43,081:INFO:_master_model_container: 18
+2026-03-27 03:04:43,081:INFO:_display_container: 2
+2026-03-27 03:04:43,083:INFO:LGBMRegressor(n_jobs=-1, random_state=123)
+2026-03-27 03:04:43,084:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:43,244:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:43,244:INFO:Creating metrics dataframe
+2026-03-27 03:04:43,253:INFO:Initializing CatBoost Regressor
+2026-03-27 03:04:43,254:INFO:Total runtime is 0.30137242873509723 minutes
+2026-03-27 03:04:43,256:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:43,257:INFO:Initializing create_model()
+2026-03-27 03:04:43,257:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=catboost, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:43,257:INFO:Checking exceptions
+2026-03-27 03:04:43,257:INFO:Importing libraries
+2026-03-27 03:04:43,257:INFO:Copying training dataset
+2026-03-27 03:04:43,264:INFO:Defining folds
+2026-03-27 03:04:43,264:INFO:Declaring metric variables
+2026-03-27 03:04:43,267:INFO:Importing untrained model
+2026-03-27 03:04:43,270:INFO:CatBoost Regressor Imported successfully
+2026-03-27 03:04:43,275:INFO:Starting cross validation
+2026-03-27 03:04:43,277:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:47,204:INFO:Calculating mean and std
+2026-03-27 03:04:47,204:INFO:Creating metrics dataframe
+2026-03-27 03:04:47,206:INFO:Uploading results into container
+2026-03-27 03:04:47,206:INFO:Uploading model into container now
+2026-03-27 03:04:47,206:INFO:_master_model_container: 19
+2026-03-27 03:04:47,206:INFO:_display_container: 2
+2026-03-27 03:04:47,206:INFO:<catboost.core.CatBoostRegressor object at 0x7aded21de390>
+2026-03-27 03:04:47,206:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:47,317:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:47,317:INFO:Creating metrics dataframe
+2026-03-27 03:04:47,324:INFO:Initializing Dummy Regressor
+2026-03-27 03:04:47,324:INFO:Total runtime is 0.3692081809043884 minutes
+2026-03-27 03:04:47,326:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:04:47,326:INFO:Initializing create_model()
+2026-03-27 03:04:47,326:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=dummy, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7adeb9ba82d0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:47,326:INFO:Checking exceptions
+2026-03-27 03:04:47,326:INFO:Importing libraries
+2026-03-27 03:04:47,326:INFO:Copying training dataset
+2026-03-27 03:04:47,330:INFO:Defining folds
+2026-03-27 03:04:47,330:INFO:Declaring metric variables
+2026-03-27 03:04:47,333:INFO:Importing untrained model
+2026-03-27 03:04:47,336:INFO:Dummy Regressor Imported successfully
+2026-03-27 03:04:47,340:INFO:Starting cross validation
+2026-03-27 03:04:47,341:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:04:47,468:INFO:Calculating mean and std
+2026-03-27 03:04:47,468:INFO:Creating metrics dataframe
+2026-03-27 03:04:47,470:INFO:Uploading results into container
+2026-03-27 03:04:47,470:INFO:Uploading model into container now
+2026-03-27 03:04:47,470:INFO:_master_model_container: 20
+2026-03-27 03:04:47,471:INFO:_display_container: 2
+2026-03-27 03:04:47,471:INFO:DummyRegressor()
+2026-03-27 03:04:47,471:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:47,579:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:04:47,579:INFO:Creating metrics dataframe
+2026-03-27 03:04:47,591:INFO:Initializing create_model()
+2026-03-27 03:04:47,591:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7adec1b986d0>, estimator=AdaBoostRegressor(random_state=123), fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:04:47,591:INFO:Checking exceptions
+2026-03-27 03:04:47,592:INFO:Importing libraries
+2026-03-27 03:04:47,592:INFO:Copying training dataset
+2026-03-27 03:04:47,596:INFO:Defining folds
+2026-03-27 03:04:47,596:INFO:Declaring metric variables
+2026-03-27 03:04:47,596:INFO:Importing untrained model
+2026-03-27 03:04:47,596:INFO:Declaring custom model
+2026-03-27 03:04:47,597:INFO:AdaBoost Regressor Imported successfully
+2026-03-27 03:04:47,598:INFO:Cross validation set to False
+2026-03-27 03:04:47,598:INFO:Fitting Model
+2026-03-27 03:04:47,690:INFO:AdaBoostRegressor(random_state=123)
+2026-03-27 03:04:47,690:INFO:create_model() successfully completed......................................
+2026-03-27 03:04:47,819:INFO:_master_model_container: 20
+2026-03-27 03:04:47,819:INFO:_display_container: 2
+2026-03-27 03:04:47,819:INFO:AdaBoostRegressor(random_state=123)
+2026-03-27 03:04:47,820:INFO:compare_models() successfully completed......................................
+2026-03-27 03:23:01,605:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 03:23:01,606:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 03:23:01,606:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 03:23:01,606:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-03-27 03:23:01,676:INFO:PyCaret RegressionExperiment
+2026-03-27 03:23:01,676:INFO:Logging name: reg-default-name
+2026-03-27 03:23:01,676:INFO:ML Usecase: MLUsecase.REGRESSION
+2026-03-27 03:23:01,676:INFO:version 3.3.2
+2026-03-27 03:23:01,676:INFO:Initializing setup()
+2026-03-27 03:23:01,676:INFO:self.USI: 5cba
+2026-03-27 03:23:01,676:INFO:self._variable_keys: {'target_param', '_ml_usecase', 'exp_id', '_available_plots', 'fold_shuffle_param', 'fold_generator', 'X', 'data', 'X_test', 'USI', 'fold_groups_param', 'idx', 'y_train', 'n_jobs_param', 'gpu_param', 'memory', 'log_plots_param', 'transform_target_param', 'html_param', 'X_train', 'pipeline', 'gpu_n_jobs_param', 'seed', 'exp_name_log', 'y', 'logging_param', 'y_test'}
+2026-03-27 03:23:01,676:INFO:Checking environment
+2026-03-27 03:23:01,676:INFO:python_version: 3.11.5
+2026-03-27 03:23:01,676:INFO:python_build: ('main', 'Sep 11 2023 13:54:46')
+2026-03-27 03:23:01,676:INFO:machine: x86_64
+2026-03-27 03:23:01,676:INFO:platform: Linux-6.8.0-106-generic-x86_64-with-glibc2.39
+2026-03-27 03:23:01,677:INFO:Memory: svmem(total=67167109120, available=54764929024, percent=18.5, used=10952413184, free=48979066880, active=11681165312, inactive=4130492416, buffers=630628352, cached=6605000704, shared=700882944, slab=922406912)
+2026-03-27 03:23:01,677:INFO:Physical Core: 6
+2026-03-27 03:23:01,677:INFO:Logical Core: 12
+2026-03-27 03:23:01,677:INFO:Checking libraries
+2026-03-27 03:23:01,677:INFO:System:
+2026-03-27 03:23:01,677:INFO:    python: 3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]
+2026-03-27 03:23:01,677:INFO:executable: /home/agbor/anaconda3/envs/tf/bin/python
+2026-03-27 03:23:01,677:INFO:   machine: Linux-6.8.0-106-generic-x86_64-with-glibc2.39
+2026-03-27 03:23:01,677:INFO:PyCaret required dependencies:
+2026-03-27 03:23:01,679:INFO:                 pip: 24.2
+2026-03-27 03:23:01,679:INFO:          setuptools: 72.1.0
+2026-03-27 03:23:01,679:INFO:             pycaret: 3.3.2
+2026-03-27 03:23:01,679:INFO:             IPython: 8.25.0
+2026-03-27 03:23:01,679:INFO:          ipywidgets: 8.1.5
+2026-03-27 03:23:01,679:INFO:                tqdm: 4.67.0
+2026-03-27 03:23:01,679:INFO:               numpy: 1.26.4
+2026-03-27 03:23:01,679:INFO:              pandas: 2.1.4
+2026-03-27 03:23:01,679:INFO:              jinja2: 3.1.4
+2026-03-27 03:23:01,679:INFO:               scipy: 1.11.4
+2026-03-27 03:23:01,679:INFO:              joblib: 1.3.2
+2026-03-27 03:23:01,679:INFO:             sklearn: 1.4.2
+2026-03-27 03:23:01,679:INFO:                pyod: 2.0.2
+2026-03-27 03:23:01,679:INFO:            imblearn: 0.12.4
+2026-03-27 03:23:01,679:INFO:   category_encoders: 2.6.3
+2026-03-27 03:23:01,679:INFO:            lightgbm: 4.5.0
+2026-03-27 03:23:01,679:INFO:               numba: 0.58.1
+2026-03-27 03:23:01,679:INFO:            requests: 2.32.3
+2026-03-27 03:23:01,679:INFO:          matplotlib: 3.7.5
+2026-03-27 03:23:01,679:INFO:          scikitplot: 0.3.7
+2026-03-27 03:23:01,679:INFO:         yellowbrick: 1.5
+2026-03-27 03:23:01,679:INFO:              plotly: 5.24.1
+2026-03-27 03:23:01,679:INFO:    plotly-resampler: Not installed
+2026-03-27 03:23:01,679:INFO:             kaleido: 0.2.1
+2026-03-27 03:23:01,679:INFO:           schemdraw: 0.15
+2026-03-27 03:23:01,679:INFO:         statsmodels: 0.14.2
+2026-03-27 03:23:01,679:INFO:              sktime: 0.26.0
+2026-03-27 03:23:01,679:INFO:               tbats: 1.1.3
+2026-03-27 03:23:01,679:INFO:            pmdarima: 2.0.4
+2026-03-27 03:23:01,679:INFO:              psutil: 5.9.0
+2026-03-27 03:23:01,679:INFO:          markupsafe: 2.1.3
+2026-03-27 03:23:01,679:INFO:             pickle5: Not installed
+2026-03-27 03:23:01,679:INFO:         cloudpickle: 3.1.1
+2026-03-27 03:23:01,679:INFO:         deprecation: 2.1.0
+2026-03-27 03:23:01,679:INFO:              xxhash: 3.5.0
+2026-03-27 03:23:01,679:INFO:           wurlitzer: 3.1.1
+2026-03-27 03:23:01,679:INFO:PyCaret optional dependencies:
+2026-03-27 03:23:01,688:INFO:                shap: 0.46.0
+2026-03-27 03:23:01,688:INFO:           interpret: 0.7.3
+2026-03-27 03:23:01,688:INFO:                umap: Not installed
+2026-03-27 03:23:01,688:INFO:     ydata_profiling: 4.16.1
+2026-03-27 03:23:01,688:INFO:  explainerdashboard: Not installed
+2026-03-27 03:23:01,688:INFO:             autoviz: Not installed
+2026-03-27 03:23:01,688:INFO:           fairlearn: Not installed
+2026-03-27 03:23:01,688:INFO:          deepchecks: Not installed
+2026-03-27 03:23:01,688:INFO:             xgboost: 2.1.3
+2026-03-27 03:23:01,688:INFO:            catboost: 1.2.7
+2026-03-27 03:23:01,688:INFO:              kmodes: Not installed
+2026-03-27 03:23:01,688:INFO:             mlxtend: Not installed
+2026-03-27 03:23:01,688:INFO:       statsforecast: Not installed
+2026-03-27 03:23:01,688:INFO:        tune_sklearn: Not installed
+2026-03-27 03:23:01,688:INFO:                 ray: Not installed
+2026-03-27 03:23:01,688:INFO:            hyperopt: Not installed
+2026-03-27 03:23:01,688:INFO:              optuna: 4.4.0
+2026-03-27 03:23:01,688:INFO:               skopt: 0.10.2
+2026-03-27 03:23:01,688:INFO:              mlflow: Not installed
+2026-03-27 03:23:01,688:INFO:              gradio: Not installed
+2026-03-27 03:23:01,688:INFO:             fastapi: Not installed
+2026-03-27 03:23:01,688:INFO:             uvicorn: Not installed
+2026-03-27 03:23:01,688:INFO:              m2cgen: Not installed
+2026-03-27 03:23:01,688:INFO:           evidently: Not installed
+2026-03-27 03:23:01,688:INFO:               fugue: Not installed
+2026-03-27 03:23:01,688:INFO:           streamlit: Not installed
+2026-03-27 03:23:01,688:INFO:             prophet: Not installed
+2026-03-27 03:23:01,688:INFO:None
+2026-03-27 03:23:01,688:INFO:Set up data.
+2026-03-27 03:23:01,692:INFO:Set up folding strategy.
+2026-03-27 03:23:01,693:INFO:Set up train/test split.
+2026-03-27 03:23:01,695:INFO:Set up index.
+2026-03-27 03:23:01,696:INFO:Assigning column types.
+2026-03-27 03:23:01,698:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2026-03-27 03:23:01,698:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,701:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,705:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,740:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,768:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,769:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:01,771:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:01,771:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,774:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,777:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,813:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,841:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,842:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:01,843:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:01,843:INFO:Engine successfully changes for model 'lasso' to 'sklearn'.
+2026-03-27 03:23:01,846:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,849:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,886:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,914:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,914:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:01,916:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:01,919:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,922:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,958:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,987:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:23:01,987:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:01,989:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:01,989:INFO:Engine successfully changes for model 'ridge' to 'sklearn'.
+2026-03-27 03:23:01,994:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,030:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,058:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,059:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:02,060:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:02,066:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,106:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,135:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,135:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:02,137:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:02,138:INFO:Engine successfully changes for model 'en' to 'sklearn'.
+2026-03-27 03:23:02,179:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,206:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,207:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:02,208:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:02,251:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,279:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,280:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:02,281:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:02,281:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2026-03-27 03:23:02,325:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,359:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:02,360:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:02,404:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-03-27 03:23:02,436:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:02,438:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:02,439:INFO:Engine successfully changes for model 'svm' to 'sklearn'.
+2026-03-27 03:23:02,524:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:02,525:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:02,596:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:02,597:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:02,599:INFO:Preparing preprocessing pipeline...
+2026-03-27 03:23:02,599:INFO:Set up simple imputation.
+2026-03-27 03:23:02,602:INFO:Set up encoding of ordinal features.
+2026-03-27 03:23:02,604:INFO:Set up encoding of categorical features.
+2026-03-27 03:23:02,692:INFO:Finished creating preprocessing pipeline.
+2026-03-27 03:23:02,719:INFO:Pipeline: Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['app_usage_time', 'screen_time',
+                                             'battery_drain',
+                                             'num_apps_installed', 'age'],
+                                    transformer=SimpleImputer())),
+                ('categorical_imputer',
+                 TransformerWrapper(include=['device_model', 'os', 'gender',
+                                             'user_behaviour'],
+                                    transformer=SimpleImputer(strategy='most_f...
+                                                               mapping=[{'col': 'os',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Android    0
+iOS        1
+NaN       -1
+dtype: int64},
+                                                                        {'col': 'gender',
+                                                                         'data_type': dtype('O'),
+                                                                         'mapping': Female    0
+Male      1
+NaN      -1
+dtype: int64}]))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['device_model', 'user_behaviour'],
+                                    transformer=OneHotEncoder(cols=['device_model',
+                                                                    'user_behaviour'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True)))])
+2026-03-27 03:23:02,719:INFO:Creating final display dataframe.
+2026-03-27 03:23:02,875:INFO:Setup _display_container:                     Description             Value
+0                    Session id               123
+1                        Target        data_usage
+2                   Target type        Regression
+3           Original data shape         (700, 10)
+4        Transformed data shape         (700, 18)
+5   Transformed train set shape         (489, 18)
+6    Transformed test set shape         (211, 18)
+7              Numeric features                 5
+8          Categorical features                 4
+9                    Preprocess              True
+10              Imputation type            simple
+11           Numeric imputation              mean
+12       Categorical imputation              mode
+13     Maximum one-hot encoding                25
+14              Encoding method              None
+15               Fold Generator             KFold
+16                  Fold Number                10
+17                     CPU Jobs                -1
+18                      Use GPU             False
+19               Log Experiment             False
+20              Experiment Name  reg-default-name
+21                          USI              5cba
+2026-03-27 03:23:02,949:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:02,951:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:03,020:INFO:Soft dependency imported: xgboost: 2.1.3
+2026-03-27 03:23:03,021:INFO:Soft dependency imported: catboost: 1.2.7
+2026-03-27 03:23:03,022:INFO:setup() successfully completed in 1.35s...............
+2026-03-27 03:23:03,029:INFO:Initializing compare_models()
+2026-03-27 03:23:03,029:INFO:compare_models(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, include=None, exclude=None, fold=None, round=4, cross_validation=True, sort=R2, n_select=1, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, 'include': None, 'exclude': None, 'fold': None, 'round': 4, 'cross_validation': True, 'sort': 'R2', 'n_select': 1, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.regression.oop.RegressionExperiment'>})
+2026-03-27 03:23:03,029:INFO:Checking exceptions
+2026-03-27 03:23:03,032:INFO:Preparing display monitor
+2026-03-27 03:23:03,050:INFO:Initializing Linear Regression
+2026-03-27 03:23:03,051:INFO:Total runtime is 3.4968058268229165e-06 minutes
+2026-03-27 03:23:03,053:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:03,053:INFO:Initializing create_model()
+2026-03-27 03:23:03,053:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=lr, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:03,053:INFO:Checking exceptions
+2026-03-27 03:23:03,053:INFO:Importing libraries
+2026-03-27 03:23:03,053:INFO:Copying training dataset
+2026-03-27 03:23:03,057:INFO:Defining folds
+2026-03-27 03:23:03,057:INFO:Declaring metric variables
+2026-03-27 03:23:03,059:INFO:Importing untrained model
+2026-03-27 03:23:03,061:INFO:Linear Regression Imported successfully
+2026-03-27 03:23:03,065:INFO:Starting cross validation
+2026-03-27 03:23:03,068:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:06,260:INFO:Calculating mean and std
+2026-03-27 03:23:06,261:INFO:Creating metrics dataframe
+2026-03-27 03:23:06,263:INFO:Uploading results into container
+2026-03-27 03:23:06,263:INFO:Uploading model into container now
+2026-03-27 03:23:06,263:INFO:_master_model_container: 1
+2026-03-27 03:23:06,263:INFO:_display_container: 2
+2026-03-27 03:23:06,264:INFO:LinearRegression(n_jobs=-1)
+2026-03-27 03:23:06,264:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:06,389:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:06,389:INFO:Creating metrics dataframe
+2026-03-27 03:23:06,394:INFO:Initializing Lasso Regression
+2026-03-27 03:23:06,394:INFO:Total runtime is 0.0557316263516744 minutes
+2026-03-27 03:23:06,397:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:06,397:INFO:Initializing create_model()
+2026-03-27 03:23:06,397:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=lasso, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:06,397:INFO:Checking exceptions
+2026-03-27 03:23:06,397:INFO:Importing libraries
+2026-03-27 03:23:06,397:INFO:Copying training dataset
+2026-03-27 03:23:06,400:INFO:Defining folds
+2026-03-27 03:23:06,401:INFO:Declaring metric variables
+2026-03-27 03:23:06,403:INFO:Importing untrained model
+2026-03-27 03:23:06,405:INFO:Lasso Regression Imported successfully
+2026-03-27 03:23:06,412:INFO:Starting cross validation
+2026-03-27 03:23:06,414:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:08,057:INFO:Calculating mean and std
+2026-03-27 03:23:08,057:INFO:Creating metrics dataframe
+2026-03-27 03:23:08,059:INFO:Uploading results into container
+2026-03-27 03:23:08,059:INFO:Uploading model into container now
+2026-03-27 03:23:08,060:INFO:_master_model_container: 2
+2026-03-27 03:23:08,060:INFO:_display_container: 2
+2026-03-27 03:23:08,060:INFO:Lasso(random_state=123)
+2026-03-27 03:23:08,060:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:08,175:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:08,175:INFO:Creating metrics dataframe
+2026-03-27 03:23:08,180:INFO:Initializing Ridge Regression
+2026-03-27 03:23:08,181:INFO:Total runtime is 0.08550394376118978 minutes
+2026-03-27 03:23:08,183:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:08,183:INFO:Initializing create_model()
+2026-03-27 03:23:08,183:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=ridge, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:08,183:INFO:Checking exceptions
+2026-03-27 03:23:08,183:INFO:Importing libraries
+2026-03-27 03:23:08,183:INFO:Copying training dataset
+2026-03-27 03:23:08,188:INFO:Defining folds
+2026-03-27 03:23:08,188:INFO:Declaring metric variables
+2026-03-27 03:23:08,191:INFO:Importing untrained model
+2026-03-27 03:23:08,193:INFO:Ridge Regression Imported successfully
+2026-03-27 03:23:08,197:INFO:Starting cross validation
+2026-03-27 03:23:08,198:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:08,337:INFO:Calculating mean and std
+2026-03-27 03:23:08,338:INFO:Creating metrics dataframe
+2026-03-27 03:23:08,340:INFO:Uploading results into container
+2026-03-27 03:23:08,340:INFO:Uploading model into container now
+2026-03-27 03:23:08,340:INFO:_master_model_container: 3
+2026-03-27 03:23:08,340:INFO:_display_container: 2
+2026-03-27 03:23:08,340:INFO:Ridge(random_state=123)
+2026-03-27 03:23:08,341:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:08,447:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:08,447:INFO:Creating metrics dataframe
+2026-03-27 03:23:08,452:INFO:Initializing Elastic Net
+2026-03-27 03:23:08,452:INFO:Total runtime is 0.0900321880976359 minutes
+2026-03-27 03:23:08,455:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:08,455:INFO:Initializing create_model()
+2026-03-27 03:23:08,455:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=en, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:08,455:INFO:Checking exceptions
+2026-03-27 03:23:08,455:INFO:Importing libraries
+2026-03-27 03:23:08,455:INFO:Copying training dataset
+2026-03-27 03:23:08,458:INFO:Defining folds
+2026-03-27 03:23:08,459:INFO:Declaring metric variables
+2026-03-27 03:23:08,460:INFO:Importing untrained model
+2026-03-27 03:23:08,463:INFO:Elastic Net Imported successfully
+2026-03-27 03:23:08,466:INFO:Starting cross validation
+2026-03-27 03:23:08,468:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:08,593:INFO:Calculating mean and std
+2026-03-27 03:23:08,594:INFO:Creating metrics dataframe
+2026-03-27 03:23:08,595:INFO:Uploading results into container
+2026-03-27 03:23:08,595:INFO:Uploading model into container now
+2026-03-27 03:23:08,595:INFO:_master_model_container: 4
+2026-03-27 03:23:08,596:INFO:_display_container: 2
+2026-03-27 03:23:08,596:INFO:ElasticNet(random_state=123)
+2026-03-27 03:23:08,596:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:08,702:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:08,702:INFO:Creating metrics dataframe
+2026-03-27 03:23:08,707:INFO:Initializing Least Angle Regression
+2026-03-27 03:23:08,707:INFO:Total runtime is 0.09427978595097859 minutes
+2026-03-27 03:23:08,709:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:08,709:INFO:Initializing create_model()
+2026-03-27 03:23:08,709:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=lar, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:08,709:INFO:Checking exceptions
+2026-03-27 03:23:08,709:INFO:Importing libraries
+2026-03-27 03:23:08,709:INFO:Copying training dataset
+2026-03-27 03:23:08,713:INFO:Defining folds
+2026-03-27 03:23:08,713:INFO:Declaring metric variables
+2026-03-27 03:23:08,715:INFO:Importing untrained model
+2026-03-27 03:23:08,717:INFO:Least Angle Regression Imported successfully
+2026-03-27 03:23:08,723:INFO:Starting cross validation
+2026-03-27 03:23:08,724:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:08,796:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_least_angle.py:688: ConvergenceWarning: Regressors in active set degenerate. Dropping a regressor, after 20 iterations, i.e. alpha=1.048e+01, with an active set of 16 regressors, and the smallest cholesky pivot element being 2.220e-16. Reduce max_iter or increase eps parameters.
+  warnings.warn(
+
+2026-03-27 03:23:08,870:INFO:Calculating mean and std
+2026-03-27 03:23:08,871:INFO:Creating metrics dataframe
+2026-03-27 03:23:08,872:INFO:Uploading results into container
+2026-03-27 03:23:08,872:INFO:Uploading model into container now
+2026-03-27 03:23:08,873:INFO:_master_model_container: 5
+2026-03-27 03:23:08,873:INFO:_display_container: 2
+2026-03-27 03:23:08,873:INFO:Lars(random_state=123)
+2026-03-27 03:23:08,873:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:08,979:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:08,979:INFO:Creating metrics dataframe
+2026-03-27 03:23:08,984:INFO:Initializing Lasso Least Angle Regression
+2026-03-27 03:23:08,985:INFO:Total runtime is 0.09890452623367309 minutes
+2026-03-27 03:23:08,987:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:08,988:INFO:Initializing create_model()
+2026-03-27 03:23:08,988:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=llar, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:08,988:INFO:Checking exceptions
+2026-03-27 03:23:08,988:INFO:Importing libraries
+2026-03-27 03:23:08,988:INFO:Copying training dataset
+2026-03-27 03:23:08,991:INFO:Defining folds
+2026-03-27 03:23:08,991:INFO:Declaring metric variables
+2026-03-27 03:23:08,994:INFO:Importing untrained model
+2026-03-27 03:23:08,996:INFO:Lasso Least Angle Regression Imported successfully
+2026-03-27 03:23:09,000:INFO:Starting cross validation
+2026-03-27 03:23:09,001:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:09,135:INFO:Calculating mean and std
+2026-03-27 03:23:09,136:INFO:Creating metrics dataframe
+2026-03-27 03:23:09,138:INFO:Uploading results into container
+2026-03-27 03:23:09,138:INFO:Uploading model into container now
+2026-03-27 03:23:09,138:INFO:_master_model_container: 6
+2026-03-27 03:23:09,138:INFO:_display_container: 2
+2026-03-27 03:23:09,139:INFO:LassoLars(random_state=123)
+2026-03-27 03:23:09,139:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:09,245:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:09,245:INFO:Creating metrics dataframe
+2026-03-27 03:23:09,250:INFO:Initializing Orthogonal Matching Pursuit
+2026-03-27 03:23:09,250:INFO:Total runtime is 0.10332253376642862 minutes
+2026-03-27 03:23:09,253:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:09,253:INFO:Initializing create_model()
+2026-03-27 03:23:09,253:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=omp, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:09,253:INFO:Checking exceptions
+2026-03-27 03:23:09,253:INFO:Importing libraries
+2026-03-27 03:23:09,253:INFO:Copying training dataset
+2026-03-27 03:23:09,257:INFO:Defining folds
+2026-03-27 03:23:09,257:INFO:Declaring metric variables
+2026-03-27 03:23:09,259:INFO:Importing untrained model
+2026-03-27 03:23:09,261:INFO:Orthogonal Matching Pursuit Imported successfully
+2026-03-27 03:23:09,265:INFO:Starting cross validation
+2026-03-27 03:23:09,266:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:09,398:INFO:Calculating mean and std
+2026-03-27 03:23:09,398:INFO:Creating metrics dataframe
+2026-03-27 03:23:09,400:INFO:Uploading results into container
+2026-03-27 03:23:09,400:INFO:Uploading model into container now
+2026-03-27 03:23:09,401:INFO:_master_model_container: 7
+2026-03-27 03:23:09,401:INFO:_display_container: 2
+2026-03-27 03:23:09,401:INFO:OrthogonalMatchingPursuit()
+2026-03-27 03:23:09,401:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:09,510:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:09,510:INFO:Creating metrics dataframe
+2026-03-27 03:23:09,515:INFO:Initializing Bayesian Ridge
+2026-03-27 03:23:09,515:INFO:Total runtime is 0.10775264898935953 minutes
+2026-03-27 03:23:09,518:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:09,518:INFO:Initializing create_model()
+2026-03-27 03:23:09,518:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=br, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:09,518:INFO:Checking exceptions
+2026-03-27 03:23:09,518:INFO:Importing libraries
+2026-03-27 03:23:09,518:INFO:Copying training dataset
+2026-03-27 03:23:09,522:INFO:Defining folds
+2026-03-27 03:23:09,522:INFO:Declaring metric variables
+2026-03-27 03:23:09,524:INFO:Importing untrained model
+2026-03-27 03:23:09,526:INFO:Bayesian Ridge Imported successfully
+2026-03-27 03:23:09,530:INFO:Starting cross validation
+2026-03-27 03:23:09,531:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:09,671:INFO:Calculating mean and std
+2026-03-27 03:23:09,671:INFO:Creating metrics dataframe
+2026-03-27 03:23:09,673:INFO:Uploading results into container
+2026-03-27 03:23:09,673:INFO:Uploading model into container now
+2026-03-27 03:23:09,674:INFO:_master_model_container: 8
+2026-03-27 03:23:09,674:INFO:_display_container: 2
+2026-03-27 03:23:09,674:INFO:BayesianRidge()
+2026-03-27 03:23:09,674:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:09,783:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:09,783:INFO:Creating metrics dataframe
+2026-03-27 03:23:09,789:INFO:Initializing Passive Aggressive Regressor
+2026-03-27 03:23:09,789:INFO:Total runtime is 0.11230703989664713 minutes
+2026-03-27 03:23:09,791:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:09,791:INFO:Initializing create_model()
+2026-03-27 03:23:09,791:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=par, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:09,791:INFO:Checking exceptions
+2026-03-27 03:23:09,791:INFO:Importing libraries
+2026-03-27 03:23:09,791:INFO:Copying training dataset
+2026-03-27 03:23:09,795:INFO:Defining folds
+2026-03-27 03:23:09,795:INFO:Declaring metric variables
+2026-03-27 03:23:09,797:INFO:Importing untrained model
+2026-03-27 03:23:09,801:INFO:Passive Aggressive Regressor Imported successfully
+2026-03-27 03:23:09,805:INFO:Starting cross validation
+2026-03-27 03:23:09,806:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:09,947:INFO:Calculating mean and std
+2026-03-27 03:23:09,947:INFO:Creating metrics dataframe
+2026-03-27 03:23:09,949:INFO:Uploading results into container
+2026-03-27 03:23:09,949:INFO:Uploading model into container now
+2026-03-27 03:23:09,950:INFO:_master_model_container: 9
+2026-03-27 03:23:09,950:INFO:_display_container: 2
+2026-03-27 03:23:09,950:INFO:PassiveAggressiveRegressor(random_state=123)
+2026-03-27 03:23:09,950:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:10,060:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:10,060:INFO:Creating metrics dataframe
+2026-03-27 03:23:10,066:INFO:Initializing Huber Regressor
+2026-03-27 03:23:10,067:INFO:Total runtime is 0.11693791945775349 minutes
+2026-03-27 03:23:10,069:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:10,069:INFO:Initializing create_model()
+2026-03-27 03:23:10,069:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=huber, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:10,069:INFO:Checking exceptions
+2026-03-27 03:23:10,069:INFO:Importing libraries
+2026-03-27 03:23:10,069:INFO:Copying training dataset
+2026-03-27 03:23:10,073:INFO:Defining folds
+2026-03-27 03:23:10,073:INFO:Declaring metric variables
+2026-03-27 03:23:10,075:INFO:Importing untrained model
+2026-03-27 03:23:10,077:INFO:Huber Regressor Imported successfully
+2026-03-27 03:23:10,082:INFO:Starting cross validation
+2026-03-27 03:23:10,087:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:10,186:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,189:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,202:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,216:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,220:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,221:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,239:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,240:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,241:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,250:WARNING:/home/agbor/anaconda3/envs/tf/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-03-27 03:23:10,286:INFO:Calculating mean and std
+2026-03-27 03:23:10,288:INFO:Creating metrics dataframe
+2026-03-27 03:23:10,292:INFO:Uploading results into container
+2026-03-27 03:23:10,293:INFO:Uploading model into container now
+2026-03-27 03:23:10,294:INFO:_master_model_container: 10
+2026-03-27 03:23:10,295:INFO:_display_container: 2
+2026-03-27 03:23:10,295:INFO:HuberRegressor()
+2026-03-27 03:23:10,295:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:10,443:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:10,443:INFO:Creating metrics dataframe
+2026-03-27 03:23:10,449:INFO:Initializing K Neighbors Regressor
+2026-03-27 03:23:10,449:INFO:Total runtime is 0.12331848541895547 minutes
+2026-03-27 03:23:10,452:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:10,452:INFO:Initializing create_model()
+2026-03-27 03:23:10,452:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=knn, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:10,452:INFO:Checking exceptions
+2026-03-27 03:23:10,452:INFO:Importing libraries
+2026-03-27 03:23:10,452:INFO:Copying training dataset
+2026-03-27 03:23:10,456:INFO:Defining folds
+2026-03-27 03:23:10,456:INFO:Declaring metric variables
+2026-03-27 03:23:10,458:INFO:Importing untrained model
+2026-03-27 03:23:10,460:INFO:K Neighbors Regressor Imported successfully
+2026-03-27 03:23:10,465:INFO:Starting cross validation
+2026-03-27 03:23:10,468:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:10,639:INFO:Calculating mean and std
+2026-03-27 03:23:10,639:INFO:Creating metrics dataframe
+2026-03-27 03:23:10,641:INFO:Uploading results into container
+2026-03-27 03:23:10,641:INFO:Uploading model into container now
+2026-03-27 03:23:10,642:INFO:_master_model_container: 11
+2026-03-27 03:23:10,642:INFO:_display_container: 2
+2026-03-27 03:23:10,642:INFO:KNeighborsRegressor(n_jobs=-1)
+2026-03-27 03:23:10,642:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:10,752:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:10,752:INFO:Creating metrics dataframe
+2026-03-27 03:23:10,758:INFO:Initializing Decision Tree Regressor
+2026-03-27 03:23:10,758:INFO:Total runtime is 0.12846216360727944 minutes
+2026-03-27 03:23:10,760:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:10,760:INFO:Initializing create_model()
+2026-03-27 03:23:10,760:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=dt, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:10,760:INFO:Checking exceptions
+2026-03-27 03:23:10,760:INFO:Importing libraries
+2026-03-27 03:23:10,760:INFO:Copying training dataset
+2026-03-27 03:23:10,764:INFO:Defining folds
+2026-03-27 03:23:10,764:INFO:Declaring metric variables
+2026-03-27 03:23:10,767:INFO:Importing untrained model
+2026-03-27 03:23:10,769:INFO:Decision Tree Regressor Imported successfully
+2026-03-27 03:23:10,773:INFO:Starting cross validation
+2026-03-27 03:23:10,775:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:10,916:INFO:Calculating mean and std
+2026-03-27 03:23:10,917:INFO:Creating metrics dataframe
+2026-03-27 03:23:10,919:INFO:Uploading results into container
+2026-03-27 03:23:10,919:INFO:Uploading model into container now
+2026-03-27 03:23:10,919:INFO:_master_model_container: 12
+2026-03-27 03:23:10,919:INFO:_display_container: 2
+2026-03-27 03:23:10,919:INFO:DecisionTreeRegressor(random_state=123)
+2026-03-27 03:23:10,919:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:11,026:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:11,026:INFO:Creating metrics dataframe
+2026-03-27 03:23:11,032:INFO:Initializing Random Forest Regressor
+2026-03-27 03:23:11,032:INFO:Total runtime is 0.13303502400716144 minutes
+2026-03-27 03:23:11,035:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:11,035:INFO:Initializing create_model()
+2026-03-27 03:23:11,035:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=rf, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:11,035:INFO:Checking exceptions
+2026-03-27 03:23:11,035:INFO:Importing libraries
+2026-03-27 03:23:11,035:INFO:Copying training dataset
+2026-03-27 03:23:11,038:INFO:Defining folds
+2026-03-27 03:23:11,038:INFO:Declaring metric variables
+2026-03-27 03:23:11,040:INFO:Importing untrained model
+2026-03-27 03:23:11,042:INFO:Random Forest Regressor Imported successfully
+2026-03-27 03:23:11,046:INFO:Starting cross validation
+2026-03-27 03:23:11,048:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:11,526:INFO:Calculating mean and std
+2026-03-27 03:23:11,527:INFO:Creating metrics dataframe
+2026-03-27 03:23:11,528:INFO:Uploading results into container
+2026-03-27 03:23:11,528:INFO:Uploading model into container now
+2026-03-27 03:23:11,529:INFO:_master_model_container: 13
+2026-03-27 03:23:11,529:INFO:_display_container: 2
+2026-03-27 03:23:11,529:INFO:RandomForestRegressor(n_jobs=-1, random_state=123)
+2026-03-27 03:23:11,529:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:11,636:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:11,636:INFO:Creating metrics dataframe
+2026-03-27 03:23:11,643:INFO:Initializing Extra Trees Regressor
+2026-03-27 03:23:11,643:INFO:Total runtime is 0.14321151971817014 minutes
+2026-03-27 03:23:11,645:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:11,645:INFO:Initializing create_model()
+2026-03-27 03:23:11,645:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=et, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:11,646:INFO:Checking exceptions
+2026-03-27 03:23:11,646:INFO:Importing libraries
+2026-03-27 03:23:11,646:INFO:Copying training dataset
+2026-03-27 03:23:11,650:INFO:Defining folds
+2026-03-27 03:23:11,650:INFO:Declaring metric variables
+2026-03-27 03:23:11,653:INFO:Importing untrained model
+2026-03-27 03:23:11,655:INFO:Extra Trees Regressor Imported successfully
+2026-03-27 03:23:11,659:INFO:Starting cross validation
+2026-03-27 03:23:11,660:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:12,039:INFO:Calculating mean and std
+2026-03-27 03:23:12,040:INFO:Creating metrics dataframe
+2026-03-27 03:23:12,041:INFO:Uploading results into container
+2026-03-27 03:23:12,041:INFO:Uploading model into container now
+2026-03-27 03:23:12,042:INFO:_master_model_container: 14
+2026-03-27 03:23:12,042:INFO:_display_container: 2
+2026-03-27 03:23:12,042:INFO:ExtraTreesRegressor(n_jobs=-1, random_state=123)
+2026-03-27 03:23:12,042:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:12,150:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:12,150:INFO:Creating metrics dataframe
+2026-03-27 03:23:12,156:INFO:Initializing AdaBoost Regressor
+2026-03-27 03:23:12,156:INFO:Total runtime is 0.15175669590632118 minutes
+2026-03-27 03:23:12,158:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:12,158:INFO:Initializing create_model()
+2026-03-27 03:23:12,158:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=ada, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:12,158:INFO:Checking exceptions
+2026-03-27 03:23:12,158:INFO:Importing libraries
+2026-03-27 03:23:12,158:INFO:Copying training dataset
+2026-03-27 03:23:12,162:INFO:Defining folds
+2026-03-27 03:23:12,162:INFO:Declaring metric variables
+2026-03-27 03:23:12,164:INFO:Importing untrained model
+2026-03-27 03:23:12,167:INFO:AdaBoost Regressor Imported successfully
+2026-03-27 03:23:12,171:INFO:Starting cross validation
+2026-03-27 03:23:12,173:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:12,404:INFO:Calculating mean and std
+2026-03-27 03:23:12,405:INFO:Creating metrics dataframe
+2026-03-27 03:23:12,407:INFO:Uploading results into container
+2026-03-27 03:23:12,408:INFO:Uploading model into container now
+2026-03-27 03:23:12,408:INFO:_master_model_container: 15
+2026-03-27 03:23:12,408:INFO:_display_container: 2
+2026-03-27 03:23:12,408:INFO:AdaBoostRegressor(random_state=123)
+2026-03-27 03:23:12,408:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:12,518:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:12,518:INFO:Creating metrics dataframe
+2026-03-27 03:23:12,524:INFO:Initializing Gradient Boosting Regressor
+2026-03-27 03:23:12,524:INFO:Total runtime is 0.15789978106816607 minutes
+2026-03-27 03:23:12,526:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:12,526:INFO:Initializing create_model()
+2026-03-27 03:23:12,526:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=gbr, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:12,526:INFO:Checking exceptions
+2026-03-27 03:23:12,526:INFO:Importing libraries
+2026-03-27 03:23:12,526:INFO:Copying training dataset
+2026-03-27 03:23:12,531:INFO:Defining folds
+2026-03-27 03:23:12,531:INFO:Declaring metric variables
+2026-03-27 03:23:12,533:INFO:Importing untrained model
+2026-03-27 03:23:12,536:INFO:Gradient Boosting Regressor Imported successfully
+2026-03-27 03:23:12,540:INFO:Starting cross validation
+2026-03-27 03:23:12,541:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:12,792:INFO:Calculating mean and std
+2026-03-27 03:23:12,792:INFO:Creating metrics dataframe
+2026-03-27 03:23:12,795:INFO:Uploading results into container
+2026-03-27 03:23:12,796:INFO:Uploading model into container now
+2026-03-27 03:23:12,796:INFO:_master_model_container: 16
+2026-03-27 03:23:12,797:INFO:_display_container: 2
+2026-03-27 03:23:12,797:INFO:GradientBoostingRegressor(random_state=123)
+2026-03-27 03:23:12,797:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:12,909:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:12,909:INFO:Creating metrics dataframe
+2026-03-27 03:23:12,916:INFO:Initializing Extreme Gradient Boosting
+2026-03-27 03:23:12,916:INFO:Total runtime is 0.16443427403767902 minutes
+2026-03-27 03:23:12,918:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:12,919:INFO:Initializing create_model()
+2026-03-27 03:23:12,919:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=xgboost, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:12,919:INFO:Checking exceptions
+2026-03-27 03:23:12,919:INFO:Importing libraries
+2026-03-27 03:23:12,919:INFO:Copying training dataset
+2026-03-27 03:23:12,922:INFO:Defining folds
+2026-03-27 03:23:12,922:INFO:Declaring metric variables
+2026-03-27 03:23:12,924:INFO:Importing untrained model
+2026-03-27 03:23:12,927:INFO:Extreme Gradient Boosting Imported successfully
+2026-03-27 03:23:12,932:INFO:Starting cross validation
+2026-03-27 03:23:12,933:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:13,447:INFO:Calculating mean and std
+2026-03-27 03:23:13,448:INFO:Creating metrics dataframe
+2026-03-27 03:23:13,449:INFO:Uploading results into container
+2026-03-27 03:23:13,450:INFO:Uploading model into container now
+2026-03-27 03:23:13,450:INFO:_master_model_container: 17
+2026-03-27 03:23:13,450:INFO:_display_container: 2
+2026-03-27 03:23:13,451:INFO:XGBRegressor(base_score=None, booster='gbtree', callbacks=None,
+             colsample_bylevel=None, colsample_bynode=None,
+             colsample_bytree=None, device='cpu', early_stopping_rounds=None,
+             enable_categorical=False, eval_metric=None, feature_types=None,
+             gamma=None, grow_policy=None, importance_type=None,
+             interaction_constraints=None, learning_rate=None, max_bin=None,
+             max_cat_threshold=None, max_cat_to_onehot=None,
+             max_delta_step=None, max_depth=None, max_leaves=None,
+             min_child_weight=None, missing=nan, monotone_constraints=None,
+             multi_strategy=None, n_estimators=None, n_jobs=-1,
+             num_parallel_tree=None, random_state=123, ...)
+2026-03-27 03:23:13,451:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:13,556:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:13,556:INFO:Creating metrics dataframe
+2026-03-27 03:23:13,563:INFO:Initializing Light Gradient Boosting Machine
+2026-03-27 03:23:13,563:INFO:Total runtime is 0.17521299123764036 minutes
+2026-03-27 03:23:13,565:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:13,565:INFO:Initializing create_model()
+2026-03-27 03:23:13,565:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=lightgbm, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:13,565:INFO:Checking exceptions
+2026-03-27 03:23:13,565:INFO:Importing libraries
+2026-03-27 03:23:13,565:INFO:Copying training dataset
+2026-03-27 03:23:13,569:INFO:Defining folds
+2026-03-27 03:23:13,569:INFO:Declaring metric variables
+2026-03-27 03:23:13,571:INFO:Importing untrained model
+2026-03-27 03:23:13,573:INFO:Light Gradient Boosting Machine Imported successfully
+2026-03-27 03:23:13,579:INFO:Starting cross validation
+2026-03-27 03:23:13,581:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:21,213:INFO:Calculating mean and std
+2026-03-27 03:23:21,214:INFO:Creating metrics dataframe
+2026-03-27 03:23:21,216:INFO:Uploading results into container
+2026-03-27 03:23:21,216:INFO:Uploading model into container now
+2026-03-27 03:23:21,216:INFO:_master_model_container: 18
+2026-03-27 03:23:21,216:INFO:_display_container: 2
+2026-03-27 03:23:21,217:INFO:LGBMRegressor(n_jobs=-1, random_state=123)
+2026-03-27 03:23:21,217:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:21,370:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:21,370:INFO:Creating metrics dataframe
+2026-03-27 03:23:21,379:INFO:Initializing CatBoost Regressor
+2026-03-27 03:23:21,379:INFO:Total runtime is 0.30547888278961177 minutes
+2026-03-27 03:23:21,382:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:21,382:INFO:Initializing create_model()
+2026-03-27 03:23:21,382:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=catboost, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:21,382:INFO:Checking exceptions
+2026-03-27 03:23:21,382:INFO:Importing libraries
+2026-03-27 03:23:21,382:INFO:Copying training dataset
+2026-03-27 03:23:21,386:INFO:Defining folds
+2026-03-27 03:23:21,386:INFO:Declaring metric variables
+2026-03-27 03:23:21,389:INFO:Importing untrained model
+2026-03-27 03:23:21,391:INFO:CatBoost Regressor Imported successfully
+2026-03-27 03:23:21,396:INFO:Starting cross validation
+2026-03-27 03:23:21,397:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:24,851:INFO:Calculating mean and std
+2026-03-27 03:23:24,851:INFO:Creating metrics dataframe
+2026-03-27 03:23:24,853:INFO:Uploading results into container
+2026-03-27 03:23:24,854:INFO:Uploading model into container now
+2026-03-27 03:23:24,854:INFO:_master_model_container: 19
+2026-03-27 03:23:24,854:INFO:_display_container: 2
+2026-03-27 03:23:24,854:INFO:<catboost.core.CatBoostRegressor object at 0x769a87510590>
+2026-03-27 03:23:24,854:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:24,963:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:24,963:INFO:Creating metrics dataframe
+2026-03-27 03:23:24,973:INFO:Initializing Dummy Regressor
+2026-03-27 03:23:24,973:INFO:Total runtime is 0.36538432836532586 minutes
+2026-03-27 03:23:24,975:INFO:SubProcess create_model() called ==================================
+2026-03-27 03:23:24,976:INFO:Initializing create_model()
+2026-03-27 03:23:24,976:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=dummy, fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=None, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x769a7d879050>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:24,976:INFO:Checking exceptions
+2026-03-27 03:23:24,976:INFO:Importing libraries
+2026-03-27 03:23:24,976:INFO:Copying training dataset
+2026-03-27 03:23:24,979:INFO:Defining folds
+2026-03-27 03:23:24,979:INFO:Declaring metric variables
+2026-03-27 03:23:24,981:INFO:Importing untrained model
+2026-03-27 03:23:24,983:INFO:Dummy Regressor Imported successfully
+2026-03-27 03:23:24,988:INFO:Starting cross validation
+2026-03-27 03:23:24,989:INFO:Cross validating with KFold(n_splits=10, random_state=None, shuffle=False), n_jobs=-1
+2026-03-27 03:23:25,132:INFO:Calculating mean and std
+2026-03-27 03:23:25,133:INFO:Creating metrics dataframe
+2026-03-27 03:23:25,134:INFO:Uploading results into container
+2026-03-27 03:23:25,135:INFO:Uploading model into container now
+2026-03-27 03:23:25,135:INFO:_master_model_container: 20
+2026-03-27 03:23:25,135:INFO:_display_container: 2
+2026-03-27 03:23:25,135:INFO:DummyRegressor()
+2026-03-27 03:23:25,135:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:25,244:INFO:SubProcess create_model() end ==================================
+2026-03-27 03:23:25,244:INFO:Creating metrics dataframe
+2026-03-27 03:23:25,259:INFO:Initializing create_model()
+2026-03-27 03:23:25,259:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x769a7db1a1d0>, estimator=AdaBoostRegressor(random_state=123), fold=KFold(n_splits=10, random_state=None, shuffle=False), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-03-27 03:23:25,259:INFO:Checking exceptions
+2026-03-27 03:23:25,260:INFO:Importing libraries
+2026-03-27 03:23:25,260:INFO:Copying training dataset
+2026-03-27 03:23:25,263:INFO:Defining folds
+2026-03-27 03:23:25,263:INFO:Declaring metric variables
+2026-03-27 03:23:25,263:INFO:Importing untrained model
+2026-03-27 03:23:25,263:INFO:Declaring custom model
+2026-03-27 03:23:25,263:INFO:AdaBoost Regressor Imported successfully
+2026-03-27 03:23:25,264:INFO:Cross validation set to False
+2026-03-27 03:23:25,264:INFO:Fitting Model
+2026-03-27 03:23:25,359:INFO:AdaBoostRegressor(random_state=123)
+2026-03-27 03:23:25,359:INFO:create_model() successfully completed......................................
+2026-03-27 03:23:25,489:INFO:_master_model_container: 20
+2026-03-27 03:23:25,489:INFO:_display_container: 2
+2026-03-27 03:23:25,489:INFO:AdaBoostRegressor(random_state=123)
+2026-03-27 03:23:25,490:INFO:compare_models() successfully completed......................................
