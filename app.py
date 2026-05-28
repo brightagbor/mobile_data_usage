@@ -364,8 +364,9 @@ st.markdown("""
 <div class="app-header">
   <div>
     <div class="header-tag">PSO · AdaBoost · Predictive Analytics</div>
-    <div class="header-title">Data<span>Pulse</span></div>
-    <div class="header-sub">Mobile data usage predictor & consumption optimizer</div>
+    <div class="header-title">Department of Computer Engineering<span></span></div>
+    <div class="header-title">Federal Polytechnic Nekede<span></span></div>
+    <div class="header-sub">Mobile Data Usage Predictor & Consumption Optimizer</div>
   </div>
   <div class="header-badge">
     Algorithm <span>Particle Swarm</span><br>
